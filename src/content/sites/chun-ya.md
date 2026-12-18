@@ -8,6 +8,8 @@ facts:
   - { label: "Surveyed passage", value: "3,739 m (12,267 ft)", source: "Chun Ya map v1.3, Sep 2024" }
   - { label: "Average line depth", value: "7.6 m (25 ft)", source: "Chun Ya map v1.3, Sep 2024" }
   - { label: "Maximum depth", value: "11 m (36 ft)", source: "Chun Ya map v1.3, Sep 2024" }
+  - { label: 'Our dives', value: "2 (2024)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "10 m", source: 'Our dive log' }
 maps:
   - file: /maps/chun-ya/chun-ya.jpg
     title: "Cenote Chun Ya"
@@ -39,3 +41,7 @@ On the right on the train road. Pay on site or collect the key at Nohoch Nah Chi
 - T left: fairly short, then EOL.
 - T right: one-tank-off restriction after 30 min. At the next T after the restriction, T right leads to the train pillars (tight, silted by the train works); T left reaches EOL after 60 min of fairly large passage, on a cookie marked Outland (but it is the direction of Caracol). See the OnlyCenotes map.
 - **Traverse to Caracol:** Caracol is closed to diving from its own entrance, but it can be reached underwater from Chun Ya.
+
+### From our dive log
+
+- Mainline to its end, including a one-tank-off restriction that silts out easily. At the end of the mainline there is a cookie marked "Outland"; opposite, a jump left takes the line to Caracol (doable by scooter).

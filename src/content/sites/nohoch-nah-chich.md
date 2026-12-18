@@ -4,6 +4,9 @@ type: cenote
 system: sistema-sac-actun
 systemName: "Sistema Sac Actun"
 position: { lat: 20.298667, lng: -87.403667 }
+facts:
+  - { label: 'Our dives', value: "7 (2018–2020)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "42 m", source: 'Our dive log' }
 maps:
   - file: /maps/nohoch-nah-chich/blue-abyss-area-cave-lines-map.jpg
     title: "Blue Abyss area"
@@ -50,3 +53,9 @@ Highway 307 Tulum → Playa, exit Labnaha, 100 m before km 240 (blue "Rancho San
 - Continuing on the Diaz line you reach the King Pong restriction, then Pet Cemetery after jumping right (not towards "Cenote I hope"). Then jump onto the long Gold line cavern and exit at Pet.
 - Continuing on the X-line you reach a tight restriction high up (to try).
 - **Downstream / Hell's Gate** (scooter, stage): the line starts near the zip line. Tie the primary on a post and go straight from the pile of rocks going down. Don't take the first line on the right but the one going left. A little before EOL, jump right 1–2 m (marked exploration / Trudy's dream). Current. Pass the restriction on the left without removing anything. Decorated canyon room, unmarked jump right, follow the wall. Air pocket (head out of the water), floating T out of the water, T left. Swim to EOL, jump onto the new line in front, pass a cenote going right (20 s), jump down right (10 s), T right to another cenote.
+
+### From our dive log
+
+- The line starts on the other side, to the left of the pool, under the snorkellers' rope: lay a fairly long primary. The current is noticeable. At the end of the mainline there is a cenote.
+- From there, the first jump left on the way back leads to a pretty area, but it starts very small (one tank off several times) and very shallow.
+- Blue Abyss: on the mainline there are backup cenotes at about 20 and 40 min. After about 60 min, jump right where a plastic cup marks the X line, then T left and jump left onto the Blue Abyss line.

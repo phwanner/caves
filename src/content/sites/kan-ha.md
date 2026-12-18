@@ -5,6 +5,9 @@ aka: ["Cenote Ancestral (new name)"]
 position: { lat: 20.19876, lng: -87.51307 }
 access:
   - { label: "Entrance: Cenote Ancestral", lat: 20.196692, lng: -87.511057, note: "Go to Cenote Ancestral to get in and pay, then continue to Kan Ha." }
+facts:
+  - { label: 'Our dives', value: "8 (2020–2024)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "25 m", source: 'Our dive log' }
 maps:
   - file: /maps/kan-ha/kan-ha.jpg
     title: "Kan Ha"
@@ -29,3 +32,7 @@ Drive to the Cenote Ancestral entrance (access point below): that is where you g
 - Known locally as Jaime's / Bruce's cave. Go to the back, to the floating bottle where the line is tied. The start is quite silty.
 - T right: easy, but a poor end.
 - T left, T left: an incredible halocline. 22 m deep.
+
+### From our dive log
+
+- T right leads to all the ends of line through a shell field. T left, T left, T left is a nice dive; so is T left, T right, jump left, T right, T right. Some passages are quite narrow.

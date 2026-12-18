@@ -6,6 +6,9 @@ systemName: "Sistema K'oox Baal"
 position: { lat: 20.361972, lng: -87.419528 }
 access:
   - { label: "Park entrance (key and payment)", lat: 20.368917, lng: -87.413139, note: "Collect the key and pay here for all the K'oox Baal cenotes." }
+facts:
+  - { label: 'Our dives', value: "1 (2020)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "12 m", source: 'Our dive log' }
 draft: true
 updated: 2026-12-17
 ---

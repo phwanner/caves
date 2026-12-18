@@ -11,6 +11,8 @@ facts:
   - { label: Average line depth, value: "10 m", source: "Marlow map, Feb 2020" }
   - { label: Maximum line depth, value: "27 m", source: "Marlow map, Feb 2020" }
   - { label: Nearby, value: "Mayan Blue (~1.5 km north-west)" }
+  - { label: 'Our dives', value: "9 (2018–2023)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "27 m", source: 'Our dive log' }
 maps:
   - file: /maps/jailhouse/jailhouse-2020.jpg
     title: Jailhouse (February 2020)
@@ -41,3 +43,9 @@ The turn-off is just before the Cristal / Escondido signs, on the left. Nothing 
 - Otherwise T left, T right, T left: 20 m deep after 25 min, halocline, end of the line after 55–60 min. Stage at 25 m.
 - **New section** (by Dave): T left at the entrance, T right, T left. A long and very tight jump at the end of the line, high on the right near the mountain-shaped pile of sand. Tight and long restriction, one tank off. Then deep (22 m) and very pretty. See the map.
 - **Cenote of the Sun** (no page yet): 100 m before the Cristal / Escondido sign on the left (dirt road), 0.8 km, then right, then left, to the black metal gate. Use the stairs, not the ladder. T at 1 min: T right. Haloclines. T left at 42 min, sidemount restriction at 60 min. 20 m deep, stage. Another cenote lies just behind.
+
+### From our dive log
+
+- T left, T right, T left to a restriction (sidemount divers can go further).
+- Swiss Syphon, then on to the Yaxbe tunnel.
+- The new section by Mr Dave (2020): T left, T right, T left to the end of the line, then a long jump right at 90°, hard to find. Low ceiling and a single-tank-off restriction, very silty (no visibility for the second diver). On the way back, a blue jump right: Snakeman's Escape.

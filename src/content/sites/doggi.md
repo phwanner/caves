@@ -2,6 +2,9 @@
 name: "Doggi"
 type: cenote
 position: { lat: 20.071904, lng: -87.621089 }
+facts:
+  - { label: 'Our dives', value: "2 (2019–2020)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "7 m", source: 'Our dive log' }
 draft: true
 updated: 2026-12-17
 ---

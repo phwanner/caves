@@ -8,6 +8,8 @@ position: { lat: 20.326704, lng: -87.39189 }
 facts:
   - { label: Area, value: Dos Ojos, Ejido Jacinto Pat }
   - { label: Entry, value: Stairs into a dry cave room }
+  - { label: 'Our dives', value: "3 (2018–2020)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "20 m", source: 'Our dive log' }
 maps:
   - file: /maps/tak-be-ha/dos-ojos-cave-lines-sketch.jpg
     title: Dos Ojos cave lines, sketch map
@@ -54,3 +56,7 @@ From the yellow barrier at the Dos Ojos entrance, drive straight on for about 3 
 - **Bones:** just before the T left (30 min by scooter) onto the Pit line, a blind jump on the right leads to the bones: T left, T left, then a jungle cenote where you connect the end of the line to the new line that restarts 20 m further to the right. Drop the scooters and fin 10 min to the bones on the right. A hole above leads to an unexplored upper level.
 - Scooter possible all the way to the Pit in sidemount.
 - **LSD line:** on the Imax line, two stalagmites on the left just after the air pocket; jump right there for the LSD line. Go to the end of the LSD line; the next two jumps go down (they are not the LSD line).
+
+### From our dive log
+
+- To the end of the LSD line: at its T, both sides are short. Back at the jump, the line continues to the T towards the Pit.

@@ -4,6 +4,9 @@ type: cenote
 position: { lat: 20.188528, lng: -87.55 }
 access:
   - { label: "Gate", lat: 20.182028, lng: -87.537583 }
+facts:
+  - { label: 'Our dives', value: "2 (2019–2022)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "10 m", source: 'Our dive log' }
 maps:
   - file: /maps/monkey-dust/img-4463.jpg
     title: "Cenote Monkey Dust"

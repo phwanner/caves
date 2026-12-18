@@ -4,6 +4,9 @@ type: cenote
 position: { lat: 20.193778, lng: -87.518222 }
 access:
   - { label: "Entrance: Rancho Santa Maria", lat: 20.193087, lng: -87.518044, note: "Enter through Rancho Santa Maria to reach the cenote." }
+facts:
+  - { label: 'Our dives', value: "3 (2020–2021)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "25 m", source: 'Our dive log' }
 maps:
   - file: /maps/santa-maria/img-7098.jpg
     title: "Santa Maria, whiteboard briefing"

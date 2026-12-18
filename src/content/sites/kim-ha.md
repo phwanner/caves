@@ -2,6 +2,9 @@
 name: "Kim Ha"
 type: cenote
 position: { lat: 20.274121, lng: -87.47834 }
+facts:
+  - { label: 'Our dives', value: "3 (2020–2024)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "27 m", source: 'Our dive log' }
 maps:
   - file: /maps/kim-ha/kim-ha-with-connection-to-tortuga.jpg
     title: "Kim Ha, with connection to Tortuga"
@@ -25,3 +28,7 @@ Same entrance as Vaca Ha and Tortuga (wooden sign "Vaca Ha / Tortuga / Kim Ha");
 
 - Deep. Stage, rebreather.
 - At the bottom of the hole: T right goes to Tortuga. T left for the circuit (pretty, short, 21 m). Then T left and the first jump left into the beautiful line far to the south (Mauro's), 20 m. Scooter.
+
+### From our dive log
+
+- Others recommend the southern part as the one to do.

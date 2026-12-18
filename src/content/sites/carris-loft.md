@@ -19,3 +19,7 @@ The site is not guarded at all: be careful with your car and leave nothing in it
 ## Diving
 
 - From Camilo's upstream: at the end of the mainline, an arrow goes up to the Loft.
+
+### From our dive log
+
+- The dark cenote reached by the track along the power lines. Get in on the road side; the line is tied to a tree in the cenote.

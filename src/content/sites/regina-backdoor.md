@@ -5,6 +5,9 @@ aka: ["Chan Aktun Ha"]
 system: sistema-regina
 systemName: "Sistema Regina"
 position: { lat: 20.195861, lng: -87.505833 }
+facts:
+  - { label: 'Our dives', value: "8 (2018–2022)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "34 m", source: 'Our dive log' }
 maps:
   - file: /maps/regina-backdoor/regina-backdoor.jpg
     title: "Regina backdoor"
@@ -31,3 +34,7 @@ The entry is a small, tight tunnel ending in a restriction. It is often not pass
 - **Deep section:** T left at 28 min, then T right at about 35 min. An arrow points right at that T (marked "007"); 1 m further there is another arrow. Jump about 10 m from it and go down, not opposite the T but rather to the right (below the mainline): deep section at 30 m, with many jumps.
 - Continuing on the other side of 007 you reach Alexis Canyon in 1–2 min. After 5 min of finning the canyon stops: jump high on the left to reach the line with the "cat & dog" jumps. Superb halocline, then the line becomes tight (sidemount).
 - **Super deep section (36 m):** same jump into the deep section, then T right and T right, then a long jump into a hole high on the left to find the fabulous Jake / Patrick section. After the twist tunnel you reach a T: T left is shallower, T right goes to the end at 36 m. Decompression, oxygen, high ppO2.
+
+### From our dive log
+
+- From Alexis Canyon a jump goes down to "High Voltage" (to an end of line). At the end of Alexis Canyon, a jump up leads to a restriction where the line continues. The "Cat" line is T left from there.

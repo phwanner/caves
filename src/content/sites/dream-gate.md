@@ -2,6 +2,9 @@
 name: "Dream Gate"
 type: cenote
 position: { lat: 20.30525, lng: -87.392785 }
+facts:
+  - { label: 'Our dives', value: "1 (2019)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "10 m", source: 'Our dive log' }
 draft: true
 updated: 2026-12-17
 ---

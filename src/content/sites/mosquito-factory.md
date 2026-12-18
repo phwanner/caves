@@ -5,6 +5,9 @@ position: { lat: 20.198778, lng: -87.541417 }
 access:
   - { label: "Parking", lat: 20.199156, lng: -87.545333 }
   - { label: "Start of the access road", lat: 20.185236, lng: -87.531558 }
+facts:
+  - { label: 'Our dives', value: "1 (2021)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "6 m", source: 'Our dive log' }
 draft: true
 updated: 2026-12-17
 ---

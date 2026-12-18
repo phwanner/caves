@@ -5,6 +5,9 @@ aka: ["Fake Mayan Blue"]
 system: sistema-regina
 systemName: "Sistema Regina"
 position: { lat: 20.196727, lng: -87.501029 }
+facts:
+  - { label: 'Our dives', value: "1 (2023)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "32 m", source: 'Our dive log' }
 maps:
   - file: /maps/mayan-blue/regina-backdoor.jpg
     title: "Regina backdoor (Chan Aktun Ha)"

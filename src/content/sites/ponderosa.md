@@ -5,6 +5,9 @@ aka: ["Jardín del Edén (commercial name)"]
 systemName: "Sistema Ponderosa"
 system: "Sistema Ponderosa"
 position: { lat: 20.488853, lng: -87.250005 }
+facts:
+  - { label: 'Our dives', value: "5 (2018–2020)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "28 m", source: 'Our dive log' }
 maps:
   - file: /maps/ponderosa/sistema-ponderosa-eden-east-region.jpg
     title: "Sistema Ponderosa, Eden East region"
@@ -36,3 +39,9 @@ Ponderosa is the cenote that gave its name to Sistema Ponderosa; it is run comme
 ## Access
 
 Diving here on your own is not allowed: to enter the cenote you must be accompanied by an approved dive centre, a guide or an instructor. Fees and rules change: check on site.
+
+## Diving
+
+### From our dive log
+
+- Dives we did: River Run, the Chapel, and the deep saltwater passage (about 27 m).

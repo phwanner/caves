@@ -4,6 +4,9 @@ type: cenote
 systemName: "Sistema Dos Pisos"
 system: "Sistema Dos Pisos"
 position: { lat: 20.18945, lng: -87.54196 }
+facts:
+  - { label: 'Our dives', value: "3 (2018–2020)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "23 m", source: 'Our dive log' }
 maps:
   - file: /maps/dos-pisos/img-4462.jpg
     title: "Dos Pisos system"
@@ -32,3 +35,7 @@ Rancho El Campesino: pink sign on the right, 50 m after km 220. Drive in and pay
 - First jump left: to try. Second jump right: poor. Jumps 3–4: loop, OK. Jumps 6–7: loop, OK. Eighth jump right: pretty (quite far to connect, but OK with a spool).
 - Another cenote after 75 min of finning: after 60 min, at the T, go right towards the double arrow. The line stops, then resumes a few metres further at the cenote (sidemount parts).
 - Taking T left instead: nicely decorated; after 22 min a second T. Left: sidemount bedding plane for about 40 min (a jump left leads to Monkey Dust, then many Ts). Right: backmount (still to do).
+
+### From our dive log
+
+- T right leads to the actual Dos Pisos cenote. T left continues to the next T, against the flow (go further with a scooter).

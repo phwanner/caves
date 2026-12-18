@@ -4,6 +4,9 @@ type: cenote
 system: sistema-sac-actun
 systemName: "Sistema Sac Actun"
 position: { lat: 20.305, lng: -87.435278 }
+facts:
+  - { label: 'Our dives', value: "8 (2018–2023)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "14 m", source: 'Our dive log' }
 maps:
   - file: /maps/nariz/nariz.jpg
     title: "Aktun-Hu cave system, Rancho Tamakas"
@@ -27,3 +30,7 @@ Nariz and Otoch Ha are at the same place. Key at Zero Gravity or Protec; about 3
 - Shortly after the platform (downstream) a very short jump reaches a T: T right is a magnificent line with giant sloth bones on the floor (slightly silty area). It gets tight at the end.
 - Upstream: T after 38 min of finning. To continue on the mainline, jump left (2 m) into a huge tunnel (the A tunnel). Taking T left, it starts to narrow after 10–15 min in a nicely decorated canyon, still possible by scooter. After 68 min a T splits two short tubes; T right is superb but EOL after 72 min. Taking T right, a new T comes quickly (5 min), whose lines end within 5 min.
 - About 13 m deep. Stage, scooter.
+
+### From our dive log
+
+- Upstream: tunnel C. Tunnel E has many short Ts; we went to the end of each.

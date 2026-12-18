@@ -2,6 +2,9 @@
 name: "El Toh"
 type: cenote
 position: { lat: 20.32942, lng: -87.383279 }
+facts:
+  - { label: 'Our dives', value: "3 (2019–2020)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "15 m", source: 'Our dive log' }
 maps:
   - file: /maps/el-toh/el-toh.jpg
     title: "El Toh"
@@ -22,3 +25,7 @@ Through the Dos Ojos entrance, then straight on for 2 km; pay at Dos Palmas (abo
 
 - The upstream line starts 30–40 m into the cavern, opposite the stairs; no primary reel needed. The jumps lead back to the mainline.
 - Big and a bit boring at first, until the T (about 50 min). T right quickly reaches EOL (possibly in a cenote). T left is sidemount and very pretty. Shallow. See the maps.
+
+### From our dive log
+
+- Mainline, T left; a third T left leads to a very small restriction.

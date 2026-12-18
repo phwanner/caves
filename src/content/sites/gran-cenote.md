@@ -4,6 +4,9 @@ type: cenote
 system: sistema-sac-actun
 systemName: "Sistema Sac Actun"
 position: { lat: 20.246582, lng: -87.464201 }
+facts:
+  - { label: 'Our dives', value: "2 (2018)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "14 m", source: 'Our dive log' }
 draft: true
 updated: 2026-12-17
 ---

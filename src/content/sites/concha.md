@@ -10,6 +10,8 @@ facts:
   - { label: Average line depth, value: "12.5 m (41 ft)", source: "Picard & Newell map, v2.0, Dec 2024" }
   - { label: Maximum depth, value: "18 m (60 ft)", source: "Picard & Newell map, v2.0, Dec 2024" }
   - { label: Nearby, value: "Fenómeno (~100 m), Outland (~800 m)" }
+  - { label: 'Our dives', value: "4 (2020–2023)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "15 m", source: 'Our dive log' }
 maps:
   - file: /maps/concha/concha-v2.0-2024-12-09.pdf
     title: Cenote Concha, v2.0 (9 Dec 2024)
@@ -46,3 +48,7 @@ Concha is just before Fenómeno, on the left, opposite the palapa: follow the st
 - The line is far left.
 - **Bones (upstream):** difficult to find if no one shows you. Take the first T to the right, swim about 13–15 min and jump left. You then zig-zag along the line a few times, up and down, and the bones are in a hole on the left: first some bones, then mastodon bones a little away from the line. They are not marked and there is no arrow: use a 15 m spool.
 - They can also be reached from the downstream: T left, T left to the end of the line.
+
+### From our dive log
+
+- Upstream: T right, then a jump left where the line turns 90° right, just before the last T. The longest route is T right, T right, T right (we turned after 110 min). The downstream is worth a dive too.

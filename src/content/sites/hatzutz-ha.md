@@ -2,6 +2,9 @@
 name: "Hatzutz Ha"
 type: cenote
 position: { lat: 20.196333, lng: -87.517361 }
+facts:
+  - { label: 'Our dives', value: "3 (2020)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "23 m", source: 'Our dive log' }
 maps:
   - file: /maps/hatzutz-ha/img-7119.jpg
     title: "Hatzutz Ha, sketch"
@@ -29,3 +32,7 @@ Rancho Santa Fiena (name as noted): 300 m on the right after the end of the firs
 - The line starts in open water in front of the pontoon on the left.
 - EOL after 40 min (after the gap, not worth going on: silty).
 - Take the first jump left on a yellow arrow: 20 m deep.
+
+### From our dive log
+
+- The mainline ends at a very low restriction. The first jump left, then T left, T right, is worth doing; so are the jumps on the way back from the end of the line.

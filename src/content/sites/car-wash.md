@@ -2,6 +2,9 @@
 name: "Car Wash (Aktun Ha)"
 type: cenote
 position: { lat: 20.274345, lng: -87.486312 }
+facts:
+  - { label: 'Our dives', value: "8 (2018–2022)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "20 m", source: 'Our dive log' }
 maps:
   - file: /maps/car-wash/car-wash.jpg
     title: "Car Wash (Aktun Ha)"
@@ -29,3 +32,7 @@ On the left, 3 km after Gran Cenote, just after Santa Cruz / Muchachos (there is
 
 - **Upstream:** go down on the right. The line is at the bottom, very far: tie your reel on the trees and go straight on, then follow the left wall of the cave to find it more easily. The line goes downwards (a little hidden).
 - **Downstream:** on the left, crossing the cenote. After Zacil Ha, a hidden jump low on the left to the Room of Tears, and a jump upward (sulphur), then very short Ts and the end of the line. The continuation of the mainline becomes sidemount after a while, but it is very nice and not very long.
+
+### From our dive log
+
+- Room of Tears: jump left on the way. The dive can also start from Zacil Ha.

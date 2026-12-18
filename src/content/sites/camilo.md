@@ -6,6 +6,8 @@ systemName: "Sistema Camilo"
 position: { lat: 20.258611, lng: -87.485611 }
 facts:
   - { label: "Resurveyed passage", value: "19,117 m (2024–2026)", source: "Zapote–Camilo map, Feb 2026" }
+  - { label: 'Our dives', value: "2 (2024)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "23 m", source: 'Our dive log' }
 maps:
   - file: /maps/camilo/sistema-camilo.jpg
     title: "Sistema Camilo"
@@ -40,3 +42,10 @@ Diving from Camilo itself seems difficult; the easiest way into Sistema Camilo i
 - Further on the mainline, a jump on the right (arrow and cookie marked "grand canyon"). In the **Grand Canyon** there is another jump marked "Milky" (a smaller canyon). You can scooter part of the Grand Canyon, but there is a halocline and it becomes sidemount.
 - Continuing on the mainline it gets tight (except in sidemount).
 - From Camilo: the downstream line leaves on the right (where the Black Forest jump arrives); the formations are full of sand. Taking the upstream, you follow the cenote, then the line turns sharply into the cave; after a while, no more sand. Two arrows going up: the low-visibility cenote. Continuing on the mainline you reach a nice halocline; at the end an arrow goes up to the Loft ([Carri's Loft](/sites/carris-loft)). Pretty, with many holes in the rock to look down through. Long line; the other jumps on the mainline are short and so-so. Scooter.
+
+### From our dive log
+
+- Muchachos has been closed for at least three years (owners). Looking for another way in, we found a property along the road with an excavated cenote that leads into the same lines: ask the owner.
+- Downstream (towards Black Forest) is now heavily silted; we turned after 30 min. Upstream, after 10–15 min, the cave suddenly becomes large and dark, brown and golden: we followed the mainline for more than an hour towards the Loft.
+- Upstream past the Loft there is a very dark section at about 1 h. The jumps along the way are short. From the Loft, T left to the next T.
+- Carri's Loft is the dark cenote reached by the track along the power lines: get in on the road side; the line is tied to a tree in the cenote.

@@ -2,6 +2,9 @@
 name: "White River"
 type: cenote
 position: { lat: 20.323472, lng: -87.431556 }
+facts:
+  - { label: 'Our dives', value: "3 (2024)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "13 m", source: 'Our dive log' }
 maps:
   - file: /maps/white-river/concha-fenomeno-whiteriver.jpg
     title: "Concha, Fenómeno and White River, line plot"
@@ -24,3 +27,10 @@ White River lies about 13 km north of Tulum. Nearby dived sites: Fenómeno (~600
 ## Access
 
 White River is reached by driving past Fenómeno and Concha, on the same jungle track. The cenote is open to divers on Sundays only. Ask locally for the current access and entrance fee, and follow the owners' rules.
+
+## Diving
+
+### From our dive log
+
+- Direct access to the cenote only on Sundays (and 25 December), because of the swimmers and the zip line. Otherwise come from Fenómeno: about 50 min of finning or 17 min by scooter.
+- An unmarked T right about 5 min from the entrance, under an arch, then T left, T right, T left: a superb section, very decorated, with stalactites and layers of different colours.

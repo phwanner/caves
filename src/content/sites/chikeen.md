@@ -4,6 +4,9 @@ type: cenote
 position: { lat: 20.179304, lng: -87.54571 }
 access:
   - { label: "Entrance", lat: 20.178159, lng: -87.545015 }
+facts:
+  - { label: 'Our dives', value: "4 (2020–2023)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "17 m", source: 'Our dive log' }
 maps:
   - file: /maps/chikeen/chikeen.jpg
     title: "Cenote Chi-Keen, stick map"
@@ -25,3 +28,7 @@ The access points we recorded are listed below. Also known as Rancho Los 3 Reyes
 - Left: sidemount, gets tight after 20 min. Right: backmount. Take T left to go down where the sidemount line joins the backmount line.
 - Two nice jumps: "Seen" and "Stress". Don't take "Duster". Further on there is a T.
 - **Drunken Snake** is 200 m further in the jungle: see its page.
+
+### From our dive log
+
+- The jump right marked "Seen" goes to an end of line: very nice. T right going down has many tank-off restrictions.

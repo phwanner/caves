@@ -2,6 +2,9 @@
 name: "Nohoch Pek"
 type: cenote
 position: { lat: 20.079889, lng: -87.619278 }
+facts:
+  - { label: 'Our dives', value: "3 (2022)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "10 m", source: 'Our dive log' }
 draft: true
 updated: 2026-12-17
 ---
@@ -20,3 +23,7 @@ In Muyil, on the right just after the Oxxo, to the end of the street. Ask Rosso 
 - T left just at the entrance, then T left to the Anaconda T.
 - **Anaconda left:** very pretty. A few restrictions without removing anything, then a restriction of at least one tank off (maybe two), which you can bypass by laying a spool into the small tunnel on the right just before it. There is a cookie marked "Oli" (possibly a lead). After that it starts to get tight; the third restriction is nasty on the way back.
 - **Anaconda right:** fin 20 min, then a right-angle turn to the left. Jump right onto the Lake Master line: superb, EOL after 40 min at a restriction where black roots are visible. On the Lake Master line, the "Riff" jump continues far.
+
+### From our dive log
+
+- From the Anaconda T: T right to the "Python" jump, jump left at "Nail" to an end of line, then a gap to "Reef".

@@ -3,6 +3,9 @@ name: "Escondido"
 type: cenote
 aka: ["Mayan Blue"]
 position: { lat: 20.194262, lng: -87.495925 }
+facts:
+  - { label: 'Our dives', value: "16 (2018–2024)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "28 m", source: 'Our dive log' }
 maps:
   - file: /maps/escondido/mayan-blue.jpg
     title: "Mayan Blue"
@@ -40,3 +43,9 @@ Opposite Cristal: pay at Cristal. Fees and rules change: check on site.
 - A third line starts even further. It drops quickly to 20 m: T left, T left, T right to reach Jailhouse.
 - Downstream at the bottom of the stairs (black); upstream further on (small path), all white, 20 m, stage.
 - Hostage Hall is a room at 27 m.
+
+### From our dive log
+
+- A tunnel: to the T towards Cristal, after the Battleship Room. Also via the Dead Arrow Passage to Hostage Hall.
+- B tunnel: to the jump at the 90° turn just before the jump to the E tunnel. It gets quite low at the end, but the cave seems to continue.
+- Be careful where you lay the primary reel: it is easy to end up in a dead-end zone.

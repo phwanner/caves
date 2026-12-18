@@ -2,6 +2,9 @@
 name: "Cha-Ayim"
 type: cenote
 position: { lat: 20.25325, lng: -87.496389 }
+facts:
+  - { label: 'Our dives', value: "1 (2022)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "25 m", source: 'Our dive log' }
 draft: true
 updated: 2026-12-17
 ---

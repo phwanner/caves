@@ -2,6 +2,9 @@
 name: "Angelita"
 type: cenote
 position: { lat: 20.13752, lng: -87.577778 }
+facts:
+  - { label: 'Our dives', value: "1 (2020)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "30 m", source: 'Our dive log' }
 draft: true
 updated: 2026-12-17
 ---

@@ -4,6 +4,9 @@ type: cenote
 system: sistema-regina
 systemName: "Sistema Regina"
 position: { lat: 20.196778, lng: -87.502306 }
+facts:
+  - { label: 'Our dives', value: "9 (2020–2021)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "36 m", source: 'Our dive log' }
 draft: true
 updated: 2026-12-17
 ---
@@ -19,3 +22,8 @@ Diving here is over: use Fake Mayan Blue instead. Shoam was the second road on t
 ## Diving
 
 - The line started outside, a little towards the back on the right.
+
+### From our dive log
+
+- When we dived it (2020–2021): the island was gone, just a big green hole, with the cave line on the left of the cenote. T left, T left, T right should join Jake's line, but it was extremely silty.
+- The deep section (about 34–36 m) was reached through T left, T left, T right, T right, a jump down, T right, T right and a jump left to a window; after the gap, T right, T right, then a jump down.

@@ -2,6 +2,9 @@
 name: "Xunaan Ha"
 type: cenote
 position: { lat: 20.343806, lng: -87.360988 }
+facts:
+  - { label: 'Our dives', value: "1 (2019)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "13 m", source: 'Our dive log' }
 maps:
   - file: /maps/xunaan-ha/xunaan-ha-road-sign.jpg
     title: "Road sign for Cenote Xunaan Ha"

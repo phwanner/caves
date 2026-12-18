@@ -8,6 +8,8 @@ facts:
   - { label: "Surveyed passage", value: "3,577 m (11,736 ft)", source: "Fenómeno Proper map v1.0, 2024" }
   - { label: "Average line depth", value: "10.7 m (35 ft)", source: "Fenómeno Proper map v1.0, 2024" }
   - { label: "Maximum depth", value: "18.6 m (61 ft)", source: "Fenómeno Proper map v1.0, 2024" }
+  - { label: 'Our dives', value: "2 (2020)", source: 'Our dive log' }
+  - { label: 'Deepest on our dives', value: "17 m", source: 'Our dive log' }
 maps:
   - file: /maps/fenomeno/fenomeno.jpg
     title: "Cenote Fenómeno"
