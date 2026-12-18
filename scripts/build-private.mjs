@@ -9,6 +9,7 @@
 //                 in a "Private notes" block, only when logged in
 //   position.txt  "lat, lng": adds a private marker on the main map (and makes a private-only
 //                 page when there is no link.txt)
+//   access.txt    access points, one per line: "label; lat, lng" (private-only pages)
 //   notes.txt     plain text; blank line = new paragraph; URLs become links
 //   *.jpg *.png   images, in file-name order (the file name is the caption)
 // A sub-folder without link.txt becomes a private-only page, listed when logged in.
@@ -53,9 +54,12 @@ for (const name of folders) {
   const link = read(join(dir, 'link.txt'));
   const pos = read(join(dir, 'position.txt')).split(/[,\s]+/).filter(Boolean).map(Number);
   const hasPos = pos.length === 2 && pos.every(Number.isFinite);
+  const access = read(join(dir, 'access.txt')).split('\n').map((l) => l.split(';')).filter((x) => x.length === 2)
+    .map(([label, ll]) => { const [lat, lng] = ll.split(',').map(Number); return { label: label.trim(), lat, lng }; })
+    .filter((a) => Number.isFinite(a.lat) && Number.isFinite(a.lng));
   const slug = link || slugify(name);
   if (link) vault.extras[link] = (vault.extras[link] || '') + html;
-  else vault.pages[slug] = { name, ...(hasPos ? { lat: pos[0], lng: pos[1] } : {}), html };
+  else vault.pages[slug] = { name, ...(hasPos ? { lat: pos[0], lng: pos[1] } : {}), access, html };
   if (hasPos) vault.points.push({ slug, name, lat: pos[0], lng: pos[1], href: link ? `/sites/${link}` : `/private/?s=${slug}` });
 }
 

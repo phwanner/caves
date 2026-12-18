@@ -33,10 +33,17 @@ import Base from '../layouts/Base.astro';
     const coords = page.lat != null
       ? `<p class="coords">${page.lat.toFixed(5)}, ${page.lng!.toFixed(5)} · <a href="https://www.google.com/maps/search/?api=1&query=${page.lat},${page.lng}">Open in Google Maps</a></p>`
       : '';
+    const acc = page.access || [];
+    const accessList = acc.length ? `<h3>Access points</h3><ul class="access-list">${acc.map((a) =>
+      `<li><strong>${esc(a.label)}</strong> · <span class="coords">${a.lat.toFixed(5)}, ${a.lng.toFixed(5)}</span> · <a href="https://www.google.com/maps/search/?api=1&query=${a.lat},${a.lng}">Google Maps</a></li>`).join('')}</ul>` : '';
     root.innerHTML = `<p><span class="badge type">Cenote</span><span class="badge private">private</span></p>
-      <h1>${esc(page.name)}</h1>${coords}<div class="map small" id="pmap"></div><div id="pbody">${page.html}</div>`;
+      <h1>${esc(page.name)}</h1>${coords}<div id="pbody">${page.html}</div>${accessList}<div class="map small" id="pmap"></div>`;
     const mapEl = document.getElementById('pmap')!;
-    if (page.lat != null) makeMap(mapEl, [{ name: page.name, lat: page.lat, lng: page.lng!, kind: 'main' }], 16);
+    const pts = [
+      ...(page.lat != null ? [{ name: page.name, lat: page.lat, lng: page.lng!, kind: 'main' as const }] : []),
+      ...acc.map((a) => ({ name: a.label, lat: a.lat, lng: a.lng, kind: 'access' as const })),
+    ];
+    if (pts.length) makeMap(mapEl, pts, 16);
     else mapEl.remove();
     await prepareImages(document.getElementById('pbody')!);
   }

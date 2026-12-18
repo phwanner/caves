@@ -3,7 +3,7 @@ export interface Vault {
   v: 2;
   points: { slug: string; name: string; lat: number; lng: number; href: string }[];
   extras: Record<string, string>; // public page slug -> extra HTML shown on that page
-  pages: Record<string, { name: string; lat?: number; lng?: number; html: string }>; // private-only pages
+  pages: Record<string, { name: string; lat?: number; lng?: number; access?: { label: string; lat: number; lng: number }[]; html: string }>; // private-only pages
 }
 
 const KEY = 'caves-vault';

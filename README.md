@@ -35,6 +35,7 @@ To update it (needs a computer with Node.js 22 and git):
 1. Keep the complete private folder outside the repository, one sub-folder per item. In each (all optional):
    - `link.txt`: slug of a public page (e.g. `aerolito`): the content is shown on that page when logged in;
    - `position.txt`: `lat, lng`: adds a private marker on the main map;
+   - `access.txt`: access points of a private-only page, one per line: `label; lat, lng`;
    - `notes.txt`: plain text (blank line = new paragraph, URLs become links);
    - images (`.jpg`, `.png`; the file name is the caption).
    A sub-folder without `link.txt` becomes a private-only page.
