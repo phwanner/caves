@@ -12,4 +12,11 @@ Nohoch Pek lies about 22 km south-west of Tulum. Nearby dived sites: Doggi (~900
 
 ## Access
 
-Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+In Muyil, on the right just after the Oxxo, to the end of the street. Ask Rosso for someone to guard the car. With a normal car, park there; with a van you can drive to the dug-out cenote with clear water. It is on the left at the barrier, not the other dirty cenote. Pay Nelson. Fees and rules change: check on site.
+
+## Diving
+
+- The line leaves on the right, 5 m from the entrance. Lots of current.
+- T left just at the entrance, then T left to the Anaconda T.
+- **Anaconda left:** very pretty. A few restrictions without removing anything, then a restriction of at least one tank off (maybe two), which you can bypass by laying a spool into the small tunnel on the right just before it. There is a cookie marked "Oli" (possibly a lead). After that it starts to get tight; the third restriction is nasty on the way back.
+- **Anaconda right:** fin 20 min, then a right-angle turn to the left. Jump right onto the Lake Master line: superb, EOL after 40 min at a restriction where black roots are visible. On the Lake Master line, the "Riff" jump continues far.

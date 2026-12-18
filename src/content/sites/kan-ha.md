@@ -23,3 +23,9 @@ Kan Ha is now run as Cenote Ancestral, its new name; the cave maps still call it
 ## Access
 
 Drive to the Cenote Ancestral entrance (access point below): that is where you get in and pay, before continuing to Kan Ha. Fees and rules change: check on site.
+
+## Diving
+
+- Known locally as Jaime's / Bruce's cave. Go to the back, to the floating bottle where the line is tied. The start is quite silty.
+- T right: easy, but a poor end.
+- T left, T left: an incredible halocline. 22 m deep.

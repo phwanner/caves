@@ -19,3 +19,7 @@ Temple of Doom lies about 2.2 km north-east of Tulum. Nearby dived sites: Calave
 ## Access
 
 Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+
+## Diving
+
+- See [Calavera](/sites/calavera): Temple of Doom is the cave dive of Cenote Calavera.

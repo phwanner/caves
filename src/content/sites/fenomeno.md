@@ -34,4 +34,10 @@ Fenómeno lies about 13 km north of Tulum. Nearby dived sites: Concha (~100 m), 
 
 ## Access
 
-Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+Continue on the Nohoch road to the end of the track (don't turn left for Nariz after 5 km): about 7 km in total from Highway 307. A small sign on a tree reads "Cenote Pedrín Feno Entrada"; go down on the right. Fees and rules change: check on site.
+
+## Diving
+
+- After 25 min, a hidden jump on the right with giant sloth bones; a line leaves from there. After 60 min, a new cenote with stairs: White River. Big and dark, scooter, 9–11 m, superb jumps.
+- T after 5 min: right is upstream, EOL after 45 min at a mini T. Just before, where the line makes a 90° angle, jump to continue the line.
+- T left at the entrance is downstream.

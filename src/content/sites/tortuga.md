@@ -30,4 +30,10 @@ Tortuga lies about 7.4 km north of Tulum. Nearby dived sites: Kim Ha (~500 m), V
 
 ## Access
 
-Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+Same entrance as Vaca Ha and Kim Ha (wooden sign "Vaca Ha / Tortuga / Kim Ha"): turn left for Tortuga. Fees and rules change: check on site.
+
+## Diving
+
+- First T left after 6–8 min, then the second T right after about 7 min: the deep section, 25 m all along for about 70 min (loop at the end). Second T left: the way out (not dived).
+- First T straight on: shallower. Second T after 10 min: left is EOL after 5 min, right continues.
+- **Turtle shell:** first T left after 6–8 min (deep section), T right after 15 min, jump left at 20 min (at the bend?), at 24 min a long jump right at the second (red) arrow, T right at 31 min. The turtle shell (black, upside down) is 1 min further on the left, about 5 m away.

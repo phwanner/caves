@@ -20,4 +20,9 @@ Sac Be Ha lies about 10 km south-west of Tulum. The maps place it in Sistema Sac
 
 ## Access
 
-The access points we recorded are listed below. Other details are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+The access points we recorded are listed below. Ask Doña Isabella to open it (WhatsApp works). She lives near the owner of Jailhouse but on the left a little further, opposite "video juegos" (written in blue) and next to the Pentecostal church "templo la vid verdadera"; black gate. The cave: about 2 km after the km 220 sign, on the right, before the long bend. Rancho Kaan Luum (written on an orange sign hanging on a big tree): orange gate with green and orange fencing and a blue post. Luis runs a car repair shop there ("taller mecánico"). The cenote is 100 m at the back on the right, after the building. Room for 2–3 cars; 20 m walk, then stairs; there are two tables. Fees and rules change: check on site.
+
+## Diving
+
+- **Sidemount:** T left at the entrance, T right at the cenote towards the double arrow (15 min). Then T right (pretty, small) or T left (many Ts further on, getting smaller).
+- **T right = upstream:** T right at the entrance, T left at 15 min, T right at 30 min. Fairly tight but OK in backmount, at least up to 100 min.

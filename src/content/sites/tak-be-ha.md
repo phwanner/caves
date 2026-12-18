@@ -44,3 +44,13 @@ The cenote is part of the Dos Ojos section of Sistema Sac Actun. A cavern line c
 Follow the signs for the Dos Ojos cenotes from Highway 307 and continue on the dirt road inside the ejido land; Tak Be Ha has its own entrance and ticket desk. The stairs are steep and long: plan for several trips with your tanks. Swimmers and cavern tours use the pool during opening hours: arrive early for a quieter entry.
 
 Entrance fees and opening hours change regularly: check on site.
+
+From the yellow barrier at the Dos Ojos entrance, drive straight on for about 3 km following the green signs; it is on the left, then turn right in front of the house. We paid about 350 MXN; for about 20 MXN the staff will carry your tanks down and back up.
+
+## Diving
+
+- At the far right of the stairs, next to the cavern line, are the cave sign and the cave line. The cave line stops a few minutes further at a gap: continue and connect a spool to the parallel **Imax** line. The Imax line goes left to Dos Ojos, or right to Tikin Chi / Kentucky Castle / the Pit.
+- **Kentucky Castle:** about 90 min by scooter: T right / T left / T left / T right, fairly close together. At the first T (30–40 min by scooter) the lines split: T right for Kentucky Castle, T left for Tikin Chi / the Pit. T right to Tikin Chi, then T left again for the Pit (gap, gap right, T left, T right, T left).
+- **Bones:** just before the T left (30 min by scooter) onto the Pit line, a blind jump on the right leads to the bones: T left, T left, then a jungle cenote where you connect the end of the line to the new line that restarts 20 m further to the right. Drop the scooters and fin 10 min to the bones on the right. A hole above leads to an unexplored upper level.
+- Scooter possible all the way to the Pit in sidemount.
+- **LSD line:** on the Imax line, two stalagmites on the left just after the air pocket; jump right there for the LSD line. Go to the end of the LSD line; the next two jumps go down (they are not the LSD line).

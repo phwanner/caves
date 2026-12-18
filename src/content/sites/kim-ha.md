@@ -19,4 +19,9 @@ Kim Ha lies about 7.1 km north of Tulum. Nearby dived sites: Vaca Ha (~450 m), T
 
 ## Access
 
-Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+Same entrance as Vaca Ha and Tortuga (wooden sign "Vaca Ha / Tortuga / Kim Ha"); on the road to Tortuga, Kim Ha is the small hole / cenote on the left. Fees and rules change: check on site.
+
+## Diving
+
+- Deep. Stage, rebreather.
+- At the bottom of the hole: T right goes to Tortuga. T left for the circuit (pretty, short, 21 m). Then T left and the first jump left into the beautiful line far to the south (Mauro's), 20 m. Scooter.

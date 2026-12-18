@@ -29,7 +29,7 @@ Aerolito is on the island of Cozumel. The cave is unlike anything else in the ar
 
 ## Access
 
-A sign now blocks the road to the main entrance pool, so you may have to park closer to the road. Keep things out of sight and leave nothing extra in the car: locals are mostly friendly but can be opportunistic.
+Getting to Cozumel: the Transcaribe car ferry leaves from Calica / Punta Venado (before Playa del Carmen) at 08:00; be there 45 min early. We paid about 1,800 MXN each way for a pickup and three people (cheaper for residents). Return ferries at 16:00 or 20:30. From the ferry, turn right, cross the tourist zone, turn right at the "Caleta" sign, then right again: a sign marks Aerolito and the cenote / lagoon. Park at the back; bumpy road. Salt water: add weight. A sign now blocks the road to the main entrance pool, so you may have to park closer to the road. Keep things out of sight and leave nothing extra in the car: locals are mostly friendly but can be opportunistic.
 
 The best way into the cave is not the big lagoon but the second, smaller pond.
 
@@ -43,5 +43,8 @@ The best way into the cave is not the big lagoon but the second, smaller pond.
 - **Red route, the road to Chankanaab:** great on a scooter. Long, dark, black passage that just keeps going; it can feel a bit repetitive.
 - **Sulfur Falls:** do the jump to Sulfur Falls and follow that mainline onwards; at the 4-way T go left and continue. Another dive: go right at the 4-way T, where the line reaches beautiful crystals around station 1600.
 - **Mystic River** (jump downwards): very nice, but sidemount only and stay sharp: the fluffy red Saharan silt at the bottom is no joke.
+- Don't take the line that leaves to the right. Lay a primary and go straight to the cave sign (nothing written on it any more), then go right to the cave line. It is far.
+- **Wonderland:** after the fourth, heavily concreted double arrow, jump at the fifth double arrow on the right (3–4 m). Then a 4-way T: take T right for Wonderland. A restriction that is not that easy in backmount, then Wonderland begins.
+- Also try the third double arrow on the right (to go far).
 
 The colours refer to the two annotated route overviews in the maps below.

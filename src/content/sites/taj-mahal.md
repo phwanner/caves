@@ -29,3 +29,8 @@ Taj Mahal (Tajma Ha) lies about 5.3 km west of Puerto Aventuras. The maps place 
 ## Access
 
 Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+
+## Diving
+
+- **The Waterfall:** 16 min on the cavern line, then make the connection where the cavern line curves, and follow the mainline to the end of the line (about 50 min). Admire the "waterfall" in the halocline.
+- It is the same line as for the Chinese Garden: see the maps.

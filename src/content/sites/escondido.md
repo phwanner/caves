@@ -31,4 +31,12 @@ Escondido is also known as Mayan Blue; do not confuse it with "Fake Mayan Blue",
 
 ## Access
 
-Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+Opposite Cristal: pay at Cristal. Fees and rules change: check on site.
+
+## Diving
+
+- **Tunnel A:** on the left just after the stairs (reel).
+- **Tunnel B:** further on, also on the left, after the small underwater hill. The line is low down (reel).
+- A third line starts even further. It drops quickly to 20 m: T left, T left, T right to reach Jailhouse.
+- Downstream at the bottom of the stairs (black); upstream further on (small path), all white, 20 m, stage.
+- Hostage Hall is a room at 27 m.

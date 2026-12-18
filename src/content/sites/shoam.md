@@ -14,4 +14,8 @@ Shoam used to be a good entrance into Sistema Regina. The cenote has since been 
 
 ## Access
 
-Diving appears to be no longer allowed: check locally before going.
+Diving here is over: use Fake Mayan Blue instead. Shoam was the second road on the left just after Mayan Blue, with a green fence on the right; at the end, a round cenote.
+
+## Diving
+
+- The line started outside, a little towards the back on the right.

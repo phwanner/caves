@@ -18,4 +18,9 @@ Calavera lies about 2.0 km north-east of Tulum. Nearby dived sites: Temple of Do
 
 ## Access
 
-Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+On the Tulum–Cobá road, on the right just after the police post (marked "cenotes"); about 200 MXN. It is a 3 m jump into the water. Fees and rules change: check on site.
+
+## Diving
+
+- On the right as you look at the stairs: find the cavern line and the cave sign; the cave line is just behind. T left and T left: sulphur zone, halocline. A second line further on: look for the arrow on the cavern line.
+- **Madonna passage:** from the permanent cavern line, in front of the sign saying not to go further without training, lay your reel and go down slightly to the left. You will find a small canyon, with the permanent line up on the left. Standing at the bottom of the stairs facing 12 o'clock, look towards 4–5 o'clock.

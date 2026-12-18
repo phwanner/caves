@@ -14,4 +14,4 @@ Coop 1 lies about 11 km west of Akumal. Nearby dived sites: Tres Estrellas (~400
 
 ## Access
 
-Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+Take the Chemuyil exit (before Akumal) and drive straight for about 20 min to the intersection at Rancho Santa Teresa, then turn left. Coop 1 is the shaft along this road. Key at Zero Gravity (or in Tulum). Fees and rules change: check on site.

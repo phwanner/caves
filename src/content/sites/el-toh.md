@@ -16,4 +16,9 @@ El Toh lies about 10 km south-west of Akumal. It is in the Dos Ojos area. Nearby
 
 ## Access
 
-Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+Through the Dos Ojos entrance, then straight on for 2 km; pay at Dos Palmas (about 250 MXN). Take the road on the right after 200 m, then straight on to a large clearing. Below is a small pool with two wooden stairs. Fees and rules change: check on site.
+
+## Diving
+
+- The upstream line starts 30–40 m into the cavern, opposite the stairs; no primary reel needed. The jumps lead back to the mainline.
+- Big and a bit boring at first, until the T (about 50 min). T right quickly reaches EOL (possibly in a cenote). T left is sidemount and very pretty. Shallow. See the maps.

@@ -15,3 +15,7 @@ Carri's Loft is the easiest entrance into Sistema Camilo. Carri's Loft lies abou
 ## Access
 
 The site is not guarded at all: be careful with your car and leave nothing in it. Vehicles parked here are at risk. Ask locally for the current access, and follow the owners' rules.
+
+## Diving
+
+- From Camilo's upstream: at the end of the mainline, an arrow goes up to the Loft.

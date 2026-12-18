@@ -32,4 +32,11 @@ Minotauro lies about 4.5 km south-west of Puerto Aventuras. The maps place it in
 
 ## Access
 
-Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+Just 20 m after the former Zero Gravity coming from Tulum, 4 km before the new Zero Gravity / Puerto Aventuras and 150 m before the Pemex. Green house; about 300 MXN. Leave your tanks at the bottom of the cenote, at the end of the path. Fees and rules change: check on site.
+
+## Diving
+
+- **Upstream:** bottom left, with your back to the stairs; the line starts in open water. Nice halocline after 25 min of finning. About 13 m; stage and scooter.
+- J1 left (12 min): very short, rejoins the mainline. J2 left (20 min): nice, goes to Cenote Estrella. J3 left: goes to another cenote. J4 left: in the halocline, very short, but just to the right a jump leads to a sidemount section. A circuit is possible.
+- **Downstream:** straight ahead at the back (back to the stairs); better to make an open-water connection. Not very pretty, sandy, with many Ts that rejoin.
+- **Nearby (no page yet):** *Sagittario*, about 250 MXN, same road as Minotauro, 7 km, then the ranch marked Sagittarius with a yellow and green gate; key at Zero Gravity. *Box Ek*, formerly known as Buena Vista: ask for the keys at the Minotauro family's house; it makes a nice traverse to Tajma Ha for complex navigation (two cars needed).

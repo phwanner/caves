@@ -13,3 +13,7 @@ Cha-Ayim lies about 5.7 km north-west of Tulum. We do not have a cave map for th
 ## Access
 
 Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+
+## Diving
+
+- **Saatan** (no page yet), about 200 m from Chan Ayim: 1–2 min walk from the power line post. Not a long dive in backmount, about 60 min until it gets a bit tighter. First T at 5 min, second at 25 min; T left then T right for the most spacious passage.

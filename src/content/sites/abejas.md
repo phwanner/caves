@@ -14,4 +14,8 @@ Abejas lies about 5.1 km north-east of Tulum. It is one of the entrances to Sist
 
 ## Access
 
-Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+2.2 km from the second Pemex leaving Tulum northbound (towards Playa), on the right just after the green road sign "Puerto Aventuras 36 km". A big telecom antenna stands on the left of Highway 307; blue sign / tarp "Caleta Tankah". Pay at the beach club on the right, remove the orange plastic road block and park 20 m further. Fees and rules change: check on site.
+
+## Diving
+
+- About 10 m deep. Porous cave with percolation; a thermocline or halocline for a good part of the dive.

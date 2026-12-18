@@ -14,4 +14,11 @@ Odyssey lies about 4.3 km south of Tulum. It is one of the entrances to Sistema 
 
 ## Access
 
-Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+Take Av. Kukulkán to the end of the buildings. At the last one (wall with graffiti; on Google: Casa Chac Mol 2) turn right to the end of the road; the cenote is on the right. Fees and rules change: check on site.
+
+## Diving
+
+- The line is in the cenote. T left at the entrance, then the middle line at the triple T, to Cenote Moon Pod.
+- Coming back from Moon Pod, don't take the first jump left but the second.
+- Not very decorated, but full of haloclines.
+- Jump onto the Simdac 2020/2021 line at the end of the line, on the right.

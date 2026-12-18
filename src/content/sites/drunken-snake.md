@@ -12,4 +12,4 @@ Drunken Snake lies about 9.1 km west of Tulum. Nearby dived sites: Chikeen (~500
 
 ## Access
 
-Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+About 200 m from Chikeen, in the jungle. There is no real path: start from the old north entrance of Chikeen. Fees and rules change: check on site.

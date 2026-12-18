@@ -38,4 +38,15 @@ Nohoch Nah Chich lies about 12 km north-east of Tulum. It is one of the entrance
 
 ## Access
 
-Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+Highway 307 Tulum → Playa, exit Labnaha, 100 m before km 240 (blue "Rancho San Felipe" on a wooden sign, "Caracol" on a tarp below), about 50 m before the brown wooden "Labnaha" sign. The road runs along the right side of the green ATV Adventure Maya house. About 10 min / 2 km, then a blue gate on the right marked Nohoch. Fees and rules change: check on site.
+
+## Diving
+
+- The mainline is far, straight ahead in front of the second staircase: put a reel. Don't go too far left or you reach the first jump.
+- First jump left: the Parker line. Arrows change direction because there are several emergency cenotes.
+- After 40–50 min of scooter (at about half speed): a 2–3 m jump on the right marked "X line" (towards Pet Cemetery). At that point there are 2 arrows towards Nohoch and 1 the other way.
+- After 8–10 min of scooter: a T between the Diaz line (left) and the X-line (right).
+- Midway between the X jump and Pet Cemetery (13–15 min from the T), where the line turns 90°, a red double arrow: jump left, marked "Blue Abyss line" on the jump. 10 min of finning, tight, no scooter; 64 m at the bottom at the restriction. See [Blue Abyss](/sites/blue-abyss).
+- Continuing on the Diaz line you reach the King Pong restriction, then Pet Cemetery after jumping right (not towards "Cenote I hope"). Then jump onto the long Gold line cavern and exit at Pet.
+- Continuing on the X-line you reach a tight restriction high up (to try).
+- **Downstream / Hell's Gate** (scooter, stage): the line starts near the zip line. Tie the primary on a post and go straight from the pile of rocks going down. Don't take the first line on the right but the one going left. A little before EOL, jump right 1–2 m (marked exploration / Trudy's dream). Current. Pass the restriction on the left without removing anything. Decorated canyon room, unmarked jump right, follow the wall. Air pocket (head out of the water), floating T out of the water, T left. Swim to EOL, jump onto the new line in front, pass a cenote going right (20 s), jump down right (10 s), T right to another cenote.

@@ -12,4 +12,10 @@ Doggi lies about 22 km south-west of Tulum. Nearby dived sites: Ixel (~100 m), N
 
 ## Access
 
-Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+Key and payment (about 350 MXN) at Protec. Just at the Muyil exit (sign), take the path on the right. Landmark: a power pole marked "44" in black on yellow, 20 m before the "3 Reyes" shop. The path turns left after four strange buildings with rounded roofs; 50 m further, a grey metal gate. Fees and rules change: check on site.
+
+## Diving
+
+- North line: a jump right just at the entrance (marked "norte"). 50 min with two one-tank-off restrictions, then it gets tight.
+- The mainline is prettier than the north line: T left after 5 min and EOL after 22 min (very pretty). T right and T right again, then a jump left onto the trip line; it gets tight after 60 min.
+- Doggi may be connected to Caterpillar.

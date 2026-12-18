@@ -14,4 +14,8 @@ Nai Tucha lies about 12 km west of Akumal. Nearby dived sites: Tres Estrellas (~
 
 ## Access
 
-Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+Nai Tucha is now closed. To dive this part of the system, drive to the end of the Chemuyil road to Koi.
+
+## Diving
+
+- When it was open, Nai Tucha was fine with a scooter.

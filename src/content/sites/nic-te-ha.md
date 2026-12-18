@@ -14,4 +14,8 @@ Nic Te Ha lies about 11 km south-west of Akumal. It is in the Dos Ojos area. Nea
 
 ## Access
 
-Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+About 2 km from the Dos Ojos entrance, just before Dos Palmas on the right. Fees and rules change: check on site.
+
+## Diving
+
+- The line goes to the Pit; possible by scooter all the way to the Pit.

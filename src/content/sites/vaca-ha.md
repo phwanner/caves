@@ -19,4 +19,10 @@ Vaca Ha lies about 6.8 km north of Tulum. Nearby dived sites: Kim Ha (~450 m), T
 
 ## Access
 
-Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+Vaca Ha, Tortuga and Kim Ha share one entrance: 3 km after Gran Cenote, 1 km after the Pemex, on the right. Don't take the track just before the green metal "Vaca Ha" sign but the one 50 m after: wooden sign "Vaca Ha / Tortuga / Kim Ha", gate; about 200 MXN. Straight on for Vaca Ha. Fees and rules change: check on site.
+
+## Diving
+
+- There is a deco station at 6 m for oxygen.
+- Take the second jump down on the left (not far from the entrance) to enter the deep section. There is a one-tank-off restriction. A long halocline / silt section, not easy for the second and third divers by scooter. Then a T left / right = loop, then a floating T. T left leads to Tucha Ha.
+- There is also a short jump that starts a very long section at varying depths ("Enormo land"). EOL after about 45 min of scooter from the jump.

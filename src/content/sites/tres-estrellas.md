@@ -19,4 +19,4 @@ Tres Estrellas lies about 12 km west of Akumal. Nearby dived sites: Nai Tucha (~
 
 ## Access
 
-Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+Take the Chemuyil exit (before Akumal) and drive straight for about 20 min to the intersection at Rancho Santa Teresa, then turn left. Tres Estrellas is between the Coop 1 shaft and Nai Tucha, on the right at the end of the road (space to park). The stairs are in bad shape, but the walk is easy. Key at Zero Gravity (or in Tulum). Fees and rules change: check on site.

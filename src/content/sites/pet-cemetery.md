@@ -24,4 +24,8 @@ Pet Cemetery lies about 13 km north-east of Tulum. It is in the Dos Ojos area. N
 
 ## Access
 
-Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+Through the Dos Ojos park: entrance at km 246 coming from Tulum ("Dos Ojos" written in blue), then T left, T left. The Dos Ojos entrance was about 600 MXN. Fees and rules change: check on site.
+
+## Diving
+
+- Starting point for Blue Abyss and Dark Side of the Moon. See [Blue Abyss](/sites/blue-abyss).

@@ -21,4 +21,4 @@ Caracol lies about 11 km north-east of Tulum. Nearby dived sites: Paanah (~100 m
 
 ## Access
 
-Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+Caracol (Dzonot Tucha) is closed to diving from its own entrance. It can still be reached underwater, on a traverse from [Chun Ya](/sites/chun-ya).

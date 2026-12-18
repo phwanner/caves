@@ -32,3 +32,7 @@ This cenote is known among divers as "Fake Mayan Blue", to tell it apart from th
 ## Access
 
 Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+
+## Diving
+
+- For the deep sections of Sistema Regina, see [Regina backdoor](/sites/regina-backdoor): Fake Mayan Blue is the usual start.

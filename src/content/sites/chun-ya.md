@@ -31,4 +31,11 @@ Chun Ya lies about 12 km north-east of Tulum. Nearby dived sites: Outland (~750 
 
 ## Access
 
-Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+On the right on the train road. Pay on site or collect the key at Nohoch Nah Chich. Sidemount only. Fees and rules change: check on site.
+
+## Diving
+
+- The line starts in open water on a big stalagmite; get in at the stairs.
+- T left: fairly short, then EOL.
+- T right: one-tank-off restriction after 30 min. At the next T after the restriction, T right leads to the train pillars (tight, silted by the train works); T left reaches EOL after 60 min of fairly large passage, on a cookie marked Outland (but it is the direction of Caracol). See the OnlyCenotes map.
+- **Traverse to Caracol:** Caracol is closed to diving from its own entrance, but it can be reached underwater from Chun Ya.

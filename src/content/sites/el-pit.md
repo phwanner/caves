@@ -14,4 +14,10 @@ El Pit lies about 13 km south-west of Akumal. It is in the Dos Ojos area. Nearby
 
 ## Access
 
-Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+A guide is required. Take the retorno after km 245 (after the bridge). Pay at the entrance and continue straight: Dos Ojos is on the left at 2.4 km. Continue straight to the small yellow Sac Aktun / Pit sign at 4 km and turn left. At the Jacinto Pat / Pit sign turn right (5 km). Fees and rules change: check on site.
+
+## Diving
+
+- **T section** (advanced sidemount) starts just behind the Pit ladder: put your head into the restriction to see the line.
+- First T left: the line ends quickly but there are jumps. Always T right: one single-tank restriction and one (or two) no-mount restrictions, 35–40 min to the end. Everything can be done in about 2 hours. The second T left is quite tight and superb. 5–10 m deep. See the drawing.
+- **Upstream line** on the far right: 12 m deep, all white. A complete camelid skeleton lies 2 min to the right of the entrance.

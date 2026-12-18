@@ -24,4 +24,11 @@ Dos Pisos lies about 8.4 km west of Tulum. Nearby dived sites: Drunken Snake (~8
 
 ## Access
 
-Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+Rancho El Campesino: pink sign on the right, 50 m after km 220. Drive in and pay at the house (about 200 MXN), then take the path on the left twice (marked Cenote) for 1 km. Fees and rules change: check on site.
+
+## Diving
+
+- The outside line starts to the left of the water entry. The mainline is a little tight for 3–4 min, then large.
+- First jump left: to try. Second jump right: poor. Jumps 3–4: loop, OK. Jumps 6–7: loop, OK. Eighth jump right: pretty (quite far to connect, but OK with a spool).
+- Another cenote after 75 min of finning: after 60 min, at the T, go right towards the double arrow. The line stops, then resumes a few metres further at the cenote (sidemount parts).
+- Taking T left instead: nicely decorated; after 22 min a second T. Left: sidemount bedding plane for about 40 min (a jump left leads to Monkey Dust, then many Ts). Right: backmount (still to do).

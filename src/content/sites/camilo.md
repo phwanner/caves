@@ -27,4 +27,16 @@ Camilo lies about 5.7 km north of Tulum. Nearby dived sites: Carri's Loft (~100 
 
 ## Access
 
+On the left, 500 m after the Pemex on the Tulum–Cobá road (marked "Santa Cruz"). Call the guardian, Juvenito. Take the path left, then left, then right. Muchachos is closed: Camilo can also be entered from the ranch just before, or from the cenote by the power lines (a big vertical tree stands opposite, to the left of the water entry; the line is tied to it and arrives in the upstream). Fees and rules change: check on site.
+
 Diving from Camilo itself seems difficult; the easiest way into Sistema Camilo is through Carri's Loft.
+
+## Diving
+
+- Round cenote; the line on the left is visible. Deep. Scooter / stage.
+- The first jump on the mainline (a loop) is short and not worth it.
+- After 20–25 min finning (8 min by scooter), a jump on the left: the **Black Forest** line (yellow cookie marked "black forest" on the jump line). At the end of Black Forest, connect onto the line and go right towards Cenote Camilo, and carry on from there.
+- After Black Forest, on the mainline, a jump left: the **Hass line**, halocline, EOL quickly.
+- Further on the mainline, a jump on the right (arrow and cookie marked "grand canyon"). In the **Grand Canyon** there is another jump marked "Milky" (a smaller canyon). You can scooter part of the Grand Canyon, but there is a halocline and it becomes sidemount.
+- Continuing on the mainline it gets tight (except in sidemount).
+- From Camilo: the downstream line leaves on the right (where the Black Forest jump arrives); the formations are full of sand. Taking the upstream, you follow the cenote, then the line turns sharply into the cave; after a while, no more sand. Two arrows going up: the low-visibility cenote. Continuing on the mainline you reach a nice halocline; at the end an arrow goes up to the Loft ([Carri's Loft](/sites/carris-loft)). Pretty, with many holes in the rock to look down through. Long line; the other jumps on the mainline are short and so-so. Scooter.

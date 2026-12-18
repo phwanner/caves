@@ -18,4 +18,10 @@ Chikeen lies about 9.1 km south-west of Tulum. Nearby dived sites: Drunken Snake
 
 ## Access
 
-The access points we recorded are listed below. Other details are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+The access points we recorded are listed below. Also known as Rancho Los 3 Reyes / Xa Ay Ha. On the right just past km 219: the first gate on the right after the km 219 sign (which stands on the left side, facing the other way). Metal gate, nothing marked. Go to the far end. Key at Protec. Fees and rules change: check on site.
+
+## Diving
+
+- Left: sidemount, gets tight after 20 min. Right: backmount. Take T left to go down where the sidemount line joins the backmount line.
+- Two nice jumps: "Seen" and "Stress". Don't take "Duster". Further on there is a T.
+- **Drunken Snake** is 200 m further in the jungle: see its page.

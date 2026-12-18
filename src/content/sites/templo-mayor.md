@@ -14,4 +14,4 @@ Templo Mayor lies about 11 km west of Akumal. Nearby dived sites: Koi (~100 m), 
 
 ## Access
 
-Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+The cenote with the spiral staircase near Koi, at the end of the Chemuyil road. Fees and rules change: check on site.

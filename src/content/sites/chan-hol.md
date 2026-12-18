@@ -28,4 +28,10 @@ Chan Hol lies about 12 km south-west of Tulum. Nearby dived sites: Mango (~250 m
 
 ## Access
 
-Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+Rancho Loma Linda de los Mucuyes, km 215. Fees and rules change: check on site.
+
+## Diving
+
+- The mainline becomes very pretty after a somewhat boring start.
+- T left (3 m) and left (close to the main line). Sidemount: to the right, three jumps on the right make the alternative west section (the second jump is "Mr Fury Balls"). By scooter: T right / T right.
+- Jump right after 8 min from a white arrow, jump left after 22 min at a yellow glow arrow, jump right at 27 min at a white arrow marked "LR". Then T right onto the "Shimano" section (marked on the arrow), T right "Wildspitze", T right at the "Dave & Nadia" arrow.

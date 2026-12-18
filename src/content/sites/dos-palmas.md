@@ -12,4 +12,8 @@ Dos Palmas lies about 11 km south-west of Akumal. It is in the Dos Ojos area. Ne
 
 ## Access
 
-Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+Through the Dos Ojos entrance, then straight on for 1.5 km: Dos Palmas is where the restaurant is. Fees and rules change: check on site.
+
+## Diving
+
+- **Dos Palmas to the Pit:** Dos Palmas to Dos Ojos is 30 min by scooter on the cavern line. At 39 min jump onto another line just before Barbie / Crocodile. Go to the end of that line (50 min), connect onto the other line and go right (scooter drop). T left at 113 min. Pass Cenote Tikin Chi at 116 min (the line goes up). T left at 133 min. Arrive at the Pit by the upper line on the right at 200 min.

@@ -25,4 +25,8 @@ Outland lies about 12 km north of Tulum. Nearby dived sites: Chun Ya (~750 m), C
 
 ## Access
 
-Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+On the Nohoch road, about 6 km: a big rock at the entrance and a black metal gate. Pay and collect the key at Nohoch Nah Chich. Fees and rules change: check on site.
+
+## Diving
+
+- See the White Dunes, Outland & Naia map by Dave Marlow: three jumps marked "Mr Dave" are magnificent.

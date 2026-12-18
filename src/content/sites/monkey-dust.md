@@ -18,4 +18,8 @@ Monkey Dust lies about 9.2 km west of Tulum. Nearby dived sites: Drunken Snake (
 
 ## Access
 
-The access points we recorded are listed below. Other details are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+The access points we recorded are listed below. The ranch road just after Dos Pisos: unpainted wooden gate with a "se vende huevos" sign (see the gate below). A high-clearance vehicle is needed. About 2 km, then 150 m on foot in the jungle. Fees and rules change: check on site.
+
+## Diving
+
+- Huge caves. Water entry in the middle of the wooden walkway; the line is on the right.

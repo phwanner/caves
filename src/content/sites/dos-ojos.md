@@ -15,3 +15,7 @@ Dos Ojos lies about 11 km south-west of Akumal. Nearby dived sites: Bat Cave (~1
 ## Access
 
 Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+
+## Diving
+
+- **Dos Ojos to the LSD line:** mainline cavern (Barbie line), 45 min to the dry cave (bats). Continue to a small restriction between two stalagmites, then jump right into the LSD section. At the end there is a T (either side): a nice, tight canyon.

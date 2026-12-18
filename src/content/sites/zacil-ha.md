@@ -12,4 +12,8 @@ Zacil Ha lies about 7.4 km north of Tulum. Nearby dived sites: Car Wash (Aktun H
 
 ## Access
 
-Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+50 m after Car Wash, on the left. If the main entrance is closed, go round to the right. Fees and rules change: check on site.
+
+## Diving
+
+- Entering at Zacil Ha saves about 10 min on the line to the Room of Tears, and the reel is easier to lay.

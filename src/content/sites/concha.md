@@ -38,3 +38,11 @@ The cave is a relatively shallow dive with an average line depth around 12 metre
 The cenote is reached by a long, rough dirt track through the jungle. A high-clearance vehicle or a 4x4 is strongly recommended, especially after rain. There are no facilities at the water: bring everything you need for the day.
 
 The land belongs to the ejido and access arrangements change. Ask locally for the current contact before driving in, and pay the fee to the people looking after the site.
+
+Concha is just before Fenómeno, on the left, opposite the palapa: follow the stone-lined path going down. From Highway 307 it is about 7 km on the Nohoch road, to the end of the track (don't turn left for Nariz after 5 km).
+
+## Diving
+
+- The line is far left.
+- **Bones (upstream):** difficult to find if no one shows you. Take the first T to the right, swim about 13–15 min and jump left. You then zig-zag along the line a few times, up and down, and the bones are in a hole on the left: first some bones, then mastodon bones a little away from the line. They are not marked and there is no arrow: use a 15 m spool.
+- They can also be reached from the downstream: T left, T left to the end of the line.

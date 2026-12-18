@@ -22,4 +22,10 @@ Hatzutz Ha lies about 5.7 km west of Tulum. Nearby dived sites: Santa Maria (~30
 
 ## Access
 
-Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+Rancho Santa Fiena (name as noted): 300 m on the right after the end of the first left bend. Nothing is marked any more. Benito looks after it (horses and dogs); about 250 MXN. Fees and rules change: check on site.
+
+## Diving
+
+- The line starts in open water in front of the pontoon on the left.
+- EOL after 40 min (after the gap, not worth going on: silty).
+- Take the first jump left on a yellow arrow: 20 m deep.
