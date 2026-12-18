@@ -13,6 +13,10 @@ import Base from '../layouts/Base.astro';
   </form>
 
   <div id="vault"></div>
+  <div id="lightbox" hidden>
+    <img alt="" />
+    <p><a target="_blank" rel="noopener">Open in a new tab</a> · tap anywhere to close</p>
+  </div>
 </Base>
 
 <style>
@@ -20,6 +24,10 @@ import Base from '../layouts/Base.astro';
   .login label { display: grid; gap: 0.3rem; color: var(--muted); font-size: 0.9rem; }
   .login input { font: inherit; padding: 0.6rem 0.7rem; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--text); }
   .login button { font: inherit; padding: 0.6rem; border-radius: 8px; border: 1px solid var(--accent); background: transparent; color: var(--accent); cursor: pointer; }
+  #lightbox { position: fixed; inset: 0; z-index: 2000; background: rgba(0,0,0,0.92); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 1rem; overflow: auto; }
+  #lightbox[hidden] { display: none; }
+  #lightbox img { max-width: 100%; max-height: 85vh; object-fit: contain; }
+  #lightbox p { color: var(--muted); font-size: 0.9rem; }
 </style>
 
 <script>
@@ -38,12 +46,26 @@ import Base from '../layouts/Base.astro';
     return new TextDecoder().decode(plain);
   }
 
+  const box = document.getElementById('lightbox')!;
+  const boxImg = box.querySelector('img')!;
+  const boxLink = box.querySelector('a')!;
+  function show(url: string) { boxImg.src = url; boxLink.href = url; box.hidden = false; }
+  box.addEventListener('click', (ev) => { if (ev.target !== boxLink) box.hidden = true; });
+
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     const f = new FormData(form);
     msg.textContent = 'Opening…';
     try {
       vault.innerHTML = await open(String(f.get('user')), String(f.get('pass')));
+      // Browsers refuse to open data: URLs in a new tab: switch every image to a blob: URL
+      for (const a of vault.querySelectorAll<HTMLAnchorElement>('a.thumb')) {
+        if (!a.href.startsWith('data:')) continue;
+        const url = URL.createObjectURL(await (await fetch(a.href)).blob());
+        a.href = url;
+        const img = a.querySelector('img'); if (img) img.src = url;
+        a.addEventListener('click', (ev) => { ev.preventDefault(); show(url); });
+      }
       form.hidden = true;
       msg.textContent = '';
     } catch {
