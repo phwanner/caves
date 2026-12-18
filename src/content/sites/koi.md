@@ -16,9 +16,4 @@ Koi lies about 11 km west of Akumal. Nearby dived sites: Templo Mayor (~100 m), 
 
 ## Access
 
-The access points we recorded are listed below. Drive to the end of the Chemuyil road; key and payment at the park entrance (access point below). The stairs are in bad shape. Nearby there is another cenote with a spiral staircase (Templo Mayor). Fees and rules change: check on site.
-
-## Diving
-
-- On the line, going left is the direction of Koi, but the jump that should go left is hard to find.
-- Taking the line to the right you reach a T: T right is big and well decorated, T left a little smaller.
+The access points we recorded are listed below. At the end of the Chemuyil road; key and payment at the park entrance (access point below). We have never dived Koi: the access is very difficult, down a long, old wooden ladder that is rotten.

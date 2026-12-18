@@ -17,7 +17,7 @@ updated: 2026-12-17
 
 ## Situation
 
-Tres Estrellas lies about 12 km west of Akumal. Nearby dived sites: Nai Tucha (~250 m), Coop 1 (~400 m), Koi (~750 m), Templo Mayor (~850 m). It is one of the entrances to Sistema K'oox Baal.
+Tres Estrellas lies about 12 km west of Akumal. Nearby dived sites: Nai Tucha (~250 m), Coop 1 (~400 m), Templo Mayor (~850 m). It is one of the entrances to Sistema K'oox Baal.
 
 ## Access
 

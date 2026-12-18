@@ -12,7 +12,7 @@ updated: 2026-12-17
 
 ## Situation
 
-Nai Tucha lies about 12 km west of Akumal. Nearby dived sites: Tres Estrellas (~250 m), Coop 1 (~450 m), Koi (~500 m), Templo Mayor (~600 m). It is one of the entrances to Sistema K'oox Baal. We do not have a cave map for this site yet.
+Nai Tucha lies about 12 km west of Akumal. Nearby dived sites: Tres Estrellas (~250 m), Coop 1 (~450 m), Templo Mayor (~600 m). It is one of the entrances to Sistema K'oox Baal. We do not have a cave map for this site yet.
 
 ## Access
 
