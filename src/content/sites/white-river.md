@@ -9,6 +9,7 @@ maps:
   - file: /maps/white-river/white-river-jump-to-stupid-decorated.jpg
     title: "White River, jump to Stupid Decorated, line plot"
     credit: "Author not stated on the map"
+    caption: "Route to the Stupid Decorated section (blue line): jump right early on and follow this path through some power cave. The first T is a floating T (\"Alex\"). At the second T, pick either side, you won't be disappointed: the left side is more up and down but stupid decorated; the right side, to the east, is bigger power cave."
   - file: /maps/white-river/white-river-main-line.jpg
     title: "White River main line, line plot"
     credit: "Author not stated on the map"

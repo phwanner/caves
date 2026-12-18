@@ -22,7 +22,7 @@ const sites = defineCollection({
       .default([]),
     facts: z.array(z.object({ label: z.string(), value: z.string(), source: z.string().optional() })).default([]),
     maps: z
-      .array(z.object({ file: z.string(), title: z.string(), credit: z.string(), source: z.string().optional() }))
+      .array(z.object({ file: z.string(), title: z.string(), credit: z.string(), source: z.string().optional(), caption: z.string().optional() }))
       .default([]),
     sources: z.array(z.object({ title: z.string(), url: z.string() })).default([]),
     restricted: z.string().optional(),

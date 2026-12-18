@@ -94,6 +94,7 @@ const gmaps = d.position ? `https://www.google.com/maps/search/?api=1&query=${d.
               <div>{m.title}{!isImg(m.file) && <span class="badge" style="margin-left:0.4rem">PDF</span>}</div>
               <div class="credit">{m.credit}</div>
               {m.source && <div class="credit">{m.source}</div>}
+              {m.caption && <p class="caption">{m.caption}</p>}
             </div>
           </div>
         ))}
