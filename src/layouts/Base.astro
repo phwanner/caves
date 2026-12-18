@@ -27,6 +27,7 @@ const full = title === 'Riviera Maya Caves' ? title : `${title} · Riviera Maya 
       <form id="login-form" class="login-panel" hidden>
         <label>User <input name="user" autocomplete="username" required /></label>
         <label>Password <input name="pass" type="password" autocomplete="current-password" required /></label>
+        <label class="remember"><input name="remember" type="checkbox" /> Remember me</label>
         <button type="submit">Log in</button>
         <span class="login-msg" role="status"></span>
       </form>
@@ -40,7 +41,7 @@ const full = title === 'Riviera Maya Caves' ? title : `${title} · Riviera Maya 
     </footer>
   </body>
   <script>
-    import { getVault, login, logout, prepareImages, type Vault } from '../scripts/vault';
+    import { loadVault, login, logout, prepareImages, type Vault } from '../scripts/vault';
 
     const toggle = document.getElementById('login-toggle') as HTMLButtonElement;
     const form = document.getElementById('login-form') as HTMLFormElement;
@@ -56,6 +57,7 @@ const full = title === 'Riviera Maya Caves' ? title : `${title} · Riviera Maya 
     }
 
     async function apply(vault: Vault) {
+      loggedIn = true;
       document.documentElement.classList.add('logged-in');
       toggle.textContent = 'Logout';
       addPrivatePoints(vault);
@@ -76,8 +78,9 @@ const full = title === 'Riviera Maya Caves' ? title : `${title} · Riviera Maya 
       document.dispatchEvent(new CustomEvent('caves:vault', { detail: vault }));
     }
 
+    let loggedIn = false;
     toggle.addEventListener('click', () => {
-      if (getVault()) { logout(); location.reload(); return; }
+      if (loggedIn) { logout(); location.reload(); return; }
       form.hidden = !form.hidden;
       if (!form.hidden) (form.elements.namedItem('user') as HTMLInputElement).focus();
     });
@@ -87,7 +90,7 @@ const full = title === 'Riviera Maya Caves' ? title : `${title} · Riviera Maya 
       const f = new FormData(form);
       msg.textContent = 'Opening…';
       try {
-        const vault = await login(String(f.get('user')), String(f.get('pass')));
+        const vault = await login(String(f.get('user')), String(f.get('pass')), f.get('remember') === 'on');
         form.hidden = true;
         msg.textContent = '';
         await apply(vault);
@@ -96,7 +99,6 @@ const full = title === 'Riviera Maya Caves' ? title : `${title} · Riviera Maya 
       }
     });
 
-    const v = getVault();
-    if (v) apply(v);
+    loadVault().then((v) => { if (v) apply(v); });
   </script>
 </html>

@@ -64,7 +64,12 @@ for (const name of folders) {
 }
 
 const iter = 600000;
-const salt = crypto.getRandomValues(new Uint8Array(16));
+// Keep the salt of the existing vault so "Remember me" logins survive content updates
+// (they stop working when the password changes, since the key no longer matches).
+let salt = crypto.getRandomValues(new Uint8Array(16));
+if (existsSync('public/private/vault.json') && !process.env.CAVES_NEW_SALT) {
+  try { salt = Uint8Array.from(Buffer.from(JSON.parse(readFileSync('public/private/vault.json', 'utf8')).salt, 'base64')); } catch { /* keep the new salt */ }
+}
 const iv = crypto.getRandomValues(new Uint8Array(12));
 const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(`${user}:${pass}`), 'PBKDF2', false, ['deriveKey']);
 const key = await crypto.subtle.deriveKey({ name: 'PBKDF2', salt, iterations: iter, hash: 'SHA-256' }, base, { name: 'AES-GCM', length: 256 }, false, ['encrypt']);

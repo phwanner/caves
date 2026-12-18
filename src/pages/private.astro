@@ -10,7 +10,7 @@ import Base from '../layouts/Base.astro';
 
 <script>
   import type { Vault } from '../scripts/vault';
-  import { getVault, prepareImages } from '../scripts/vault';
+  import { loadVault, prepareImages } from '../scripts/vault';
   import { makeMap } from '../scripts/map';
 
   const root = document.getElementById('private-page')!;
@@ -48,7 +48,6 @@ import Base from '../layouts/Base.astro';
     await prepareImages(document.getElementById('pbody')!);
   }
 
-  const v = getVault();
-  if (v) render(v);
+  loadVault().then((v) => { if (v) render(v); });
   document.addEventListener('caves:vault', (e) => render((e as CustomEvent).detail));
 </script>

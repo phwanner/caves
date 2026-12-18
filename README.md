@@ -44,3 +44,7 @@ To update it (needs a computer with Node.js 22 and git):
 3. Commit and push `public/private/vault.json`. GitHub Pages publishes it in a minute or two.
 
 Each run replaces the whole vault, so always run it on the complete folder.
+
+"Remember me" keeps the decryption key (never the password) in the browser until Logout. The script keeps the
+vault's salt between runs so remembered logins survive content updates; when you change the password, they
+stop working and people log in again. Set `CAVES_NEW_SALT=1` to force a new salt.
