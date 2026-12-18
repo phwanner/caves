@@ -17,7 +17,7 @@ members:
   - { name: Nai Tucha, slug: nai-tucha }
   - { name: Tan Ich }
   - { name: Shaman Ek }
-  - { name: Coop 1, slug: coop-1 }
+  - { name: Coop One, slug: coop-1 }
   - { name: Templo Mayor, slug: templo-mayor }
   - { name: Koi, slug: koi }
 maps:
@@ -43,8 +43,8 @@ updated: 2026-12-17
 
 Sistema K'oox Baal runs under the jungle inland from Chemuyil, between Akumal and Tulum. Much of it was surveyed by Czech and Slovak cave divers between 2009 and 2012, who connected several separate caves into one system of about 75 km by the end of 2012.
 
-The overview map marks nine significant cenotes, two of which we have dived, Tres Estrellas and Nai Tucha. We have also dived two other entrances of the system: Coop 1 and Templo Mayor. Koi is another entrance, which we have not dived: its access, down a long, old rotten wooden ladder, is very difficult. An earlier map from 2010 shows Tres Estrellas as part of Sistema Tux Kupaxa, before the connections.
+The overview map marks nine significant cenotes, two of which we have dived, Tres Estrellas and Nai Tucha. We have also dived two other entrances of the system: Coop One and Templo Mayor. Koi is another entrance, which we have not dived: its access, down a long, old rotten wooden ladder, is very difficult. An earlier map from 2010 shows Tres Estrellas as part of Sistema Tux Kupaxa, before the connections.
 
 ## Access
 
-The cenotes we dived in the system (Coop 1, Tres Estrellas, Nai Tucha, Templo Mayor) are reached from the Chemuyil exit of Highway 307, then about 20 min straight on to the intersection at Rancho Santa Teresa. The key and the payment for all of them are at the park entrance (access point below). Nai Tucha, closed for a while, is open again. See the pages of the individual cenotes for directions. Fees and rules change: check on site.
+The cenotes we dived in the system (Coop One, Tres Estrellas, Nai Tucha, Templo Mayor) are reached from the Chemuyil exit of Highway 307, then about 20 min straight on to the intersection at Rancho Santa Teresa. The key and the payment for all of them are at the park entrance (access point below). Nai Tucha, closed for a while, is open again. See the pages of the individual cenotes for directions. Fees and rules change: check on site.

@@ -1,5 +1,5 @@
 ---
-name: "Coop 1"
+name: "Coop One"
 type: cenote
 system: sistema-koox-baal
 systemName: "Sistema K'oox Baal"
@@ -15,11 +15,11 @@ updated: 2026-12-17
 
 ## Situation
 
-Coop 1 lies about 11 km west of Akumal. Nearby dived sites: Tres Estrellas (~400 m), Nai Tucha (~450 m), Templo Mayor (~800 m). It is one of the entrances to Sistema K'oox Baal. We do not have a cave map for this site yet.
+Coop One lies about 11 km west of Akumal. Nearby dived sites: Tres Estrellas (~400 m), Nai Tucha (~450 m), Templo Mayor (~800 m). It is one of the entrances to Sistema K'oox Baal. We do not have a cave map for this site yet.
 
 ## Access
 
-The access points we recorded are listed below. Take the Chemuyil exit (before Akumal) and drive straight for about 20 min to the intersection at Rancho Santa Teresa, then turn left. Coop 1 is the shaft along this road. Key and payment at the park entrance (access point below). Fees and rules change: check on site.
+The access points we recorded are listed below. Take the Chemuyil exit (before Akumal) and drive straight for about 20 min to the intersection at Rancho Santa Teresa, then turn left. Coop One is the shaft along this road. Key and payment at the park entrance (access point below). Fees and rules change: check on site.
 
 ## Diving
 

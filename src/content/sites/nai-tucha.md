@@ -15,11 +15,11 @@ updated: 2026-12-17
 
 ## Situation
 
-Nai Tucha lies about 12 km west of Akumal. Nearby dived sites: Tres Estrellas (~250 m), Coop 1 (~450 m), Templo Mayor (~600 m). It is one of the entrances to Sistema K'oox Baal. We do not have a cave map for this site yet.
+Nai Tucha lies about 12 km west of Akumal. Nearby dived sites: Tres Estrellas (~250 m), Coop One (~450 m), Templo Mayor (~600 m). It is one of the entrances to Sistema K'oox Baal. We do not have a cave map for this site yet.
 
 ## Access
 
-The access points we recorded are listed below. Nai Tucha is open again (it was closed for a while). Take the Chemuyil exit (before Akumal) and drive straight for about 20 min to the intersection at Rancho Santa Teresa, then turn left: Nai Tucha is at the end of the road, past the Coop 1 shaft and Tres Estrellas. Key and payment at the park entrance (access point below). Fees and rules change: check on site.
+The access points we recorded are listed below. Nai Tucha is open again (it was closed for a while). Take the Chemuyil exit (before Akumal) and drive straight for about 20 min to the intersection at Rancho Santa Teresa, then turn left: Nai Tucha is at the end of the road, past the Coop One shaft and Tres Estrellas. Key and payment at the park entrance (access point below). Fees and rules change: check on site.
 
 ## Diving
 
