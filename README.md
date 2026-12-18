@@ -22,16 +22,22 @@ GitHub Pages: Settings → Pages → Source: GitHub Actions, custom domain `cave
 
 The site is in pilot: pages carry `noindex` and `robots.txt` blocks crawlers until launch.
 
-## Private section
+## Private content
 
-`/private` shows an encrypted page that opens with a user and password. Only the encrypted file
-`public/private/vault.json` is in the repository; the clear files stay in a folder **outside** the repository.
+A **Login** button in the header opens a user/password form. Once logged in (for the browser tab),
+private content appears where it belongs: private markers on the main map (purple), a "Private notes"
+block on the public page it relates to, private-only pages (`/private/?s=<slug>`) and a "Private" list on
+`/sites`. Only the encrypted file `public/private/vault.json` is in the repository; the clear files stay in a
+folder **outside** the repository.
 
 To update it (needs a computer with Node.js 22 and git):
 
-1. Keep the complete private folder somewhere outside the repository. One sub-folder per section;
-   in each: images (`.jpg`, `.png`; the file name is the caption), optional `notes.txt` (plain text) and
-   optional `link.txt` (slug of the public page, e.g. `aerolito`).
+1. Keep the complete private folder outside the repository, one sub-folder per item. In each (all optional):
+   - `link.txt`: slug of a public page (e.g. `aerolito`): the content is shown on that page when logged in;
+   - `position.txt`: `lat, lng`: adds a private marker on the main map;
+   - `notes.txt`: plain text (blank line = new paragraph, URLs become links);
+   - images (`.jpg`, `.png`; the file name is the caption).
+   A sub-folder without `link.txt` becomes a private-only page.
 2. From the repository root run:
    `CAVES_USER=<user> CAVES_PASS=<password> node scripts/build-private.mjs <private folder>`
 3. Commit and push `public/private/vault.json`. GitHub Pages publishes it in a minute or two.

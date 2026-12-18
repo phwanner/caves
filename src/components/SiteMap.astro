@@ -1,50 +1,18 @@
 ---
-// Interactive map. `points` is a list of {name, lat, lng, href?, kind?}
+// Interactive map. `points` is a list of {name, lat, lng, href?, kind?}.
+// `main` marks the overview map, where private points are added after login.
 interface P { name: string; lat: number; lng: number; href?: string; kind?: 'site' | 'access' | 'main' }
-interface Props { points: P[]; small?: boolean; zoom?: number }
-const { points, small = false, zoom } = Astro.props;
+interface Props { points: P[]; small?: boolean; zoom?: number; main?: boolean }
+const { points, small = false, zoom, main = false } = Astro.props;
 ---
-<div class:list={['map', { small }]} data-points={JSON.stringify(points)} data-zoom={zoom ?? ''}></div>
+<div class:list={['map', { small }]} data-points={JSON.stringify(points)} data-zoom={zoom ?? ''} data-main={main ? '1' : undefined}></div>
 
 <script>
-  import L from 'leaflet';
-  import 'leaflet/dist/leaflet.css';
+  import { makeMap } from '../scripts/map';
 
-  const colors = { main: '#5fd3c6', site: '#5fd3c6', access: '#f2b04b' };
-
-  for (const el of document.querySelectorAll<HTMLElement>('.map')) {
-    const pts = JSON.parse(el.dataset.points || '[]');
-    const map = L.map(el, { scrollWheelZoom: false });
-    const osm = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      maxZoom: 19,
-      attribution: '&copy; OpenStreetMap contributors',
-    });
-    const sat = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
-      maxZoom: 19,
-      attribution: 'Imagery &copy; Esri, Maxar, Earthstar Geographics',
-    });
-    sat.addTo(map);
-    L.control.layers({ Satellite: sat, Map: osm }).addTo(map);
-
-    const markers = pts.map((p) => {
-      const kind = p.kind || 'site';
-      const m = L.circleMarker([p.lat, p.lng], {
-        radius: kind === 'access' ? 6 : 8,
-        color: '#0a1314',
-        weight: 2,
-        fillColor: p.href || kind !== 'site' ? colors[kind] : '#9db3ad',
-        fillOpacity: 0.95,
-      });
-      const label = p.href ? `<a href="${p.href}">${p.name}</a>` : `${p.name}${kind === 'site' ? '<br><small>Page coming soon</small>' : ''}`;
-      m.bindPopup(`${label}<br><small>${p.lat.toFixed(5)}, ${p.lng.toFixed(5)}</small>`);
-      return m.addTo(map);
-    });
-
-    if (markers.length === 1) {
-      map.setView(markers[0].getLatLng(), Number(el.dataset.zoom) || 16);
-    } else if (markers.length) {
-      map.fitBounds(L.featureGroup(markers).getBounds(), { padding: [30, 30], maxZoom: Number(el.dataset.zoom) || 17 });
-    }
-    el.addEventListener('click', () => map.scrollWheelZoom.enable(), { once: true });
+  for (const el of document.querySelectorAll<HTMLElement>('.map[data-points]')) {
+    const handle = makeMap(el, JSON.parse(el.dataset.points || '[]'), Number(el.dataset.zoom) || undefined);
+    (el as any).cavesMap = handle;
   }
+  document.dispatchEvent(new Event('caves:maps-ready'));
 </script>

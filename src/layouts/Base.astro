@@ -22,14 +22,81 @@ const full = title === 'Riviera Maya Caves' ? title : `${title} · Riviera Maya 
         <a href="/#map">Map</a>
         <a href="/sites">Sites</a>
         <a href="/about">About</a>
+        <button id="login-toggle" class="login-toggle" type="button">Login</button>
       </nav>
+      <form id="login-form" class="login-panel" hidden>
+        <label>User <input name="user" autocomplete="username" required /></label>
+        <label>Password <input name="pass" type="password" autocomplete="current-password" required /></label>
+        <button type="submit">Log in</button>
+        <span class="login-msg" role="status"></span>
+      </form>
     </header>
     <main>
       <slot />
     </main>
     <footer class="site-footer">
       <p>Cave maps belong to their authors and are credited on each page. Positions and notes are shared in good faith and may be out of date: always check locally before diving.</p>
-      <p>Full cave training required. <a href="/about">About this site</a> · <a href="/private">Private</a></p>
+      <p>Full cave training required. <a href="/about">About this site</a></p>
     </footer>
   </body>
+  <script>
+    import { getVault, login, logout, prepareImages, type Vault } from '../scripts/vault';
+
+    const toggle = document.getElementById('login-toggle') as HTMLButtonElement;
+    const form = document.getElementById('login-form') as HTMLFormElement;
+    const msg = form.querySelector('.login-msg') as HTMLElement;
+
+    function addPrivatePoints(vault: Vault) {
+      for (const el of document.querySelectorAll<HTMLElement>('.map[data-main]')) {
+        const pts = vault.points.map((p) => ({ ...p, kind: 'private' as const }));
+        const h = (el as any).cavesMap;
+        if (h) h.add(pts);
+        else document.addEventListener('caves:maps-ready', () => (el as any).cavesMap?.add(pts), { once: true });
+      }
+    }
+
+    async function apply(vault: Vault) {
+      document.documentElement.classList.add('logged-in');
+      toggle.textContent = 'Logout';
+      addPrivatePoints(vault);
+      for (const el of document.querySelectorAll<HTMLElement>('[data-private-extra]')) {
+        const html = vault.extras[el.dataset.privateExtra || ''];
+        if (!html) continue;
+        el.innerHTML = `<section class="private-block"><h2>Private notes</h2>${html}</section>`;
+        await prepareImages(el);
+      }
+      const list = document.getElementById('private-list');
+      if (list) {
+        const items = new Map<string, { name: string; href: string }>();
+        for (const p of vault.points) items.set(p.slug, { name: p.name, href: p.href });
+        for (const [slug, pg] of Object.entries(vault.pages)) if (!items.has(slug)) items.set(slug, { name: pg.name, href: `/private/?s=${slug}` });
+        list.innerHTML = [...items.values()].sort((a, b) => a.name.localeCompare(b.name))
+          .map((i) => `<li><a href="${i.href}">${i.name}</a> <span class="badge private">private</span></li>`).join('');
+      }
+      document.dispatchEvent(new CustomEvent('caves:vault', { detail: vault }));
+    }
+
+    toggle.addEventListener('click', () => {
+      if (getVault()) { logout(); location.reload(); return; }
+      form.hidden = !form.hidden;
+      if (!form.hidden) (form.elements.namedItem('user') as HTMLInputElement).focus();
+    });
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const f = new FormData(form);
+      msg.textContent = 'Opening…';
+      try {
+        const vault = await login(String(f.get('user')), String(f.get('pass')));
+        form.hidden = true;
+        msg.textContent = '';
+        await apply(vault);
+      } catch {
+        msg.textContent = 'Wrong user or password.';
+      }
+    });
+
+    const v = getVault();
+    if (v) apply(v);
+  </script>
 </html>

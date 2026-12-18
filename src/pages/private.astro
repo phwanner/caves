@@ -2,74 +2,46 @@
 import Base from '../layouts/Base.astro';
 ---
 <Base title="Private">
-  <h1>Private</h1>
-  <p class="lead">Material shared with us privately. It is encrypted and only opens with the login.</p>
-
-  <form id="login" class="login">
-    <label>User <input name="user" autocomplete="username" required /></label>
-    <label>Password <input name="pass" type="password" autocomplete="current-password" required /></label>
-    <button type="submit">Open</button>
-    <p id="msg" class="lead" role="status"></p>
-  </form>
-
-  <div id="vault"></div>
-  <div id="lightbox" hidden>
-    <img alt="" />
-    <p><a target="_blank" rel="noopener">Open in a new tab</a> · tap anywhere to close</p>
+  <div id="private-page">
+    <h1>Private</h1>
+    <p class="lead">Log in (top right) to see this page.</p>
   </div>
 </Base>
 
-<style>
-  .login { display: grid; gap: 0.8rem; max-width: 22rem; margin: 1.5rem 0; }
-  .login label { display: grid; gap: 0.3rem; color: var(--muted); font-size: 0.9rem; }
-  .login input { font: inherit; padding: 0.6rem 0.7rem; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--text); }
-  .login button { font: inherit; padding: 0.6rem; border-radius: 8px; border: 1px solid var(--accent); background: transparent; color: var(--accent); cursor: pointer; }
-  #lightbox { position: fixed; inset: 0; z-index: 2000; background: rgba(0,0,0,0.92); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 1rem; overflow: auto; }
-  #lightbox[hidden] { display: none; }
-  #lightbox img { max-width: 100%; max-height: 85vh; object-fit: contain; }
-  #lightbox p { color: var(--muted); font-size: 0.9rem; }
-</style>
-
 <script>
-  const form = document.getElementById('login') as HTMLFormElement;
-  const msg = document.getElementById('msg')!;
-  const vault = document.getElementById('vault')!;
-  const fromB64 = (s: string) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
+  import type { Vault } from '../scripts/vault';
+  import { getVault, prepareImages } from '../scripts/vault';
+  import { makeMap } from '../scripts/map';
 
-  async function open(user: string, pass: string) {
-    const data = await (await fetch('/private/vault.json', { cache: 'no-store' })).json();
-    const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(`${user}:${pass}`), 'PBKDF2', false, ['deriveKey']);
-    const key = await crypto.subtle.deriveKey(
-      { name: 'PBKDF2', salt: fromB64(data.salt), iterations: data.iter, hash: 'SHA-256' },
-      base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
-    const plain = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: fromB64(data.iv) }, key, fromB64(data.ct));
-    return new TextDecoder().decode(plain);
+  const root = document.getElementById('private-page')!;
+  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+
+  let done = false;
+  async function render(vault: Vault) {
+    if (done) return;
+    done = true;
+    const slug = new URLSearchParams(location.search).get('s');
+    const page = slug ? vault.pages[slug] : undefined;
+    if (!page) {
+      const items = [
+        ...vault.points.map((p) => ({ name: p.name, href: p.href })),
+        ...Object.entries(vault.pages).filter(([s]) => !vault.points.some((p) => p.slug === s)).map(([s, p]) => ({ name: p.name, href: `/private/?s=${s}` })),
+      ].sort((a, b) => a.name.localeCompare(b.name));
+      root.innerHTML = `<h1>Private</h1><ul class="site-list">${items.map((i) => `<li><a href="${i.href}">${esc(i.name)}</a></li>`).join('')}</ul>`;
+      return;
+    }
+    const coords = page.lat != null
+      ? `<p class="coords">${page.lat.toFixed(5)}, ${page.lng!.toFixed(5)} · <a href="https://www.google.com/maps/search/?api=1&query=${page.lat},${page.lng}">Open in Google Maps</a></p>`
+      : '';
+    root.innerHTML = `<p><span class="badge type">Cenote</span><span class="badge private">private</span></p>
+      <h1>${esc(page.name)}</h1>${coords}<div class="map small" id="pmap"></div><div id="pbody">${page.html}</div>`;
+    const mapEl = document.getElementById('pmap')!;
+    if (page.lat != null) makeMap(mapEl, [{ name: page.name, lat: page.lat, lng: page.lng!, kind: 'main' }], 16);
+    else mapEl.remove();
+    await prepareImages(document.getElementById('pbody')!);
   }
 
-  const box = document.getElementById('lightbox')!;
-  const boxImg = box.querySelector('img')!;
-  const boxLink = box.querySelector('a')!;
-  function show(url: string) { boxImg.src = url; boxLink.href = url; box.hidden = false; }
-  box.addEventListener('click', (ev) => { if (ev.target !== boxLink) box.hidden = true; });
-
-  form.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    const f = new FormData(form);
-    msg.textContent = 'Opening…';
-    try {
-      vault.innerHTML = await open(String(f.get('user')), String(f.get('pass')));
-      // Browsers refuse to open data: URLs in a new tab: switch every image to a blob: URL
-      for (const a of vault.querySelectorAll<HTMLAnchorElement>('a.thumb')) {
-        if (!a.href.startsWith('data:')) continue;
-        const url = URL.createObjectURL(await (await fetch(a.href)).blob());
-        a.href = url;
-        const img = a.querySelector('img'); if (img) img.src = url;
-        a.addEventListener('click', (ev) => { ev.preventDefault(); show(url); });
-      }
-      form.hidden = true;
-      msg.textContent = '';
-    } catch {
-      msg.textContent = 'Wrong user or password.';
-    }
-  });
+  const v = getVault();
+  if (v) render(v);
+  document.addEventListener('caves:vault', (e) => render((e as CustomEvent).detail));
 </script>

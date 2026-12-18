@@ -22,6 +22,11 @@ const noPosition = all.filter((s) => s.data.type === 'cenote' && !onMap.has(s.id
     </>
   )}
 
+  <div class="private-only">
+    <h2>Private</h2>
+    <ul id="private-list" class="site-list"></ul>
+  </div>
+
   <h2>Cenotes</h2>
   <ul class="site-list">
     {points.map((p) => (

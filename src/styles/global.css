@@ -65,3 +65,22 @@ main { max-width: 980px; margin: 0 auto; padding: 0 1.1rem 3rem; }
 
 .leaflet-popup-content a { color: #0b6f66; font-weight: 600; }
 .map-card .caption { margin: 0.5rem 0 0; font-size: 0.9rem; line-height: 1.5; }
+
+.login-toggle { font: inherit; font-size: 0.95rem; background: none; border: 1px solid var(--line); color: var(--muted); border-radius: 999px; padding: 0.15rem 0.8rem; cursor: pointer; }
+.logged-in .login-toggle { color: #c58cff; border-color: #c58cff; }
+.site-header { flex-wrap: wrap; }
+.login-panel { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: end; padding-top: 0.6rem; }
+.login-panel[hidden] { display: none; }
+.login-panel label { display: grid; gap: 0.2rem; color: var(--muted); font-size: 0.85rem; }
+.login-panel input { font: inherit; padding: 0.45rem 0.6rem; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--text); width: 11rem; }
+.login-panel button { font: inherit; padding: 0.45rem 0.9rem; border-radius: 8px; border: 1px solid var(--accent); background: transparent; color: var(--accent); cursor: pointer; }
+.login-msg { color: var(--muted); font-size: 0.85rem; }
+.private-block { border: 1px solid #c58cff; border-radius: 10px; padding: 0.2rem 1rem 1rem; margin: 2rem 0; background: rgba(197,140,255,0.05); }
+.private-block h2 { color: #c58cff; border-bottom-color: rgba(197,140,255,0.4); }
+.badge.private { color: #c58cff; border-color: #c58cff; }
+.private-only { display: none; }
+.logged-in .private-only { display: block; }
+#lightbox { position: fixed; inset: 0; z-index: 2000; background: rgba(0,0,0,0.92); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 1rem; overflow: auto; }
+#lightbox[hidden] { display: none; }
+#lightbox img { max-width: 100%; max-height: 85vh; object-fit: contain; }
+#lightbox p { color: var(--muted); font-size: 0.9rem; }

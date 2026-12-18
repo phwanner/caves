@@ -1,17 +1,19 @@
-// Builds the encrypted private section: public/private/vault.json
+// Builds the encrypted private content: public/private/vault.json
 //
 // Usage (from the repository root):
 //   CAVES_USER=... CAVES_PASS=... node scripts/build-private.mjs <private folder>
 //
 // The private folder must stay OUTSIDE the repository (it holds the clear files).
-// Each sub-folder is one section of the private page, shown in alphabetical order:
-//   <private folder>/
-//     Aerolito/
-//       link.txt     optional: slug of the public page, e.g. aerolito
-//       notes.txt    optional: plain text; blank line = new paragraph; URLs become links
-//       *.jpg *.png  images, shown in file-name order (file name = caption)
+// One sub-folder per item. In each sub-folder (all files optional):
+//   link.txt      slug of a PUBLIC page (e.g. aerolito): the content is shown on that page,
+//                 in a "Private notes" block, only when logged in
+//   position.txt  "lat, lng": adds a private marker on the main map (and makes a private-only
+//                 page when there is no link.txt)
+//   notes.txt     plain text; blank line = new paragraph; URLs become links
+//   *.jpg *.png   images, in file-name order (the file name is the caption)
+// A sub-folder without link.txt becomes a private-only page, listed when logged in.
 //
-// Rebuilding replaces the whole vault: always run it on the complete private folder.
+// Each run replaces the whole vault: always run it on the complete private folder.
 import { readFileSync, writeFileSync, readdirSync, statSync, existsSync, mkdirSync } from 'node:fs';
 import { join, extname, basename } from 'node:path';
 import { webcrypto as crypto } from 'node:crypto';
@@ -25,18 +27,17 @@ if (!src || !user || !pass) {
 
 const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const linkify = (s) => esc(s).replace(/https?:\/\/[^\s<]+/g, (u) => `<a href="${u}">${u}</a>`);
+const slugify = (s) => s.normalize('NFKD').replace(/[\u0300-\u036f']/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const MIME = { '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png', '.webp': 'image/webp' };
+const read = (f) => (existsSync(f) ? readFileSync(f, 'utf8').trim() : '');
 
-let html = '';
-const sections = readdirSync(src).filter((d) => statSync(join(src, d)).isDirectory()).sort();
-for (const name of sections) {
+const vault = { v: 2, points: [], extras: {}, pages: {} };
+const folders = readdirSync(src).filter((d) => statSync(join(src, d)).isDirectory()).sort();
+for (const name of folders) {
   const dir = join(src, name);
-  const slug = existsSync(join(dir, 'link.txt')) ? readFileSync(join(dir, 'link.txt'), 'utf8').trim() : '';
-  html += slug ? `<h2><a href="/sites/${esc(slug)}">${esc(name)}</a></h2>` : `<h2>${esc(name)}</h2>`;
-  if (existsSync(join(dir, 'notes.txt'))) {
-    for (const para of readFileSync(join(dir, 'notes.txt'), 'utf8').split(/\n\s*\n/)) {
-      if (para.trim()) html += `<p>${linkify(para.trim()).replace(/\n/g, '<br>')}</p>`;
-    }
+  let html = '';
+  for (const para of read(join(dir, 'notes.txt')).split(/\n\s*\n/)) {
+    if (para.trim()) html += `<p>${linkify(para.trim()).replace(/\n/g, '<br>')}</p>`;
   }
   const images = readdirSync(dir).filter((f) => MIME[extname(f).toLowerCase()]).sort();
   if (images.length) {
@@ -48,6 +49,14 @@ for (const name of sections) {
     }
     html += '</div>';
   }
+
+  const link = read(join(dir, 'link.txt'));
+  const pos = read(join(dir, 'position.txt')).split(/[,\s]+/).filter(Boolean).map(Number);
+  const hasPos = pos.length === 2 && pos.every(Number.isFinite);
+  const slug = link || slugify(name);
+  if (link) vault.extras[link] = (vault.extras[link] || '') + html;
+  else vault.pages[slug] = { name, ...(hasPos ? { lat: pos[0], lng: pos[1] } : {}), html };
+  if (hasPos) vault.points.push({ slug, name, lat: pos[0], lng: pos[1], href: link ? `/sites/${link}` : `/private/?s=${slug}` });
 }
 
 const iter = 600000;
@@ -55,8 +64,8 @@ const salt = crypto.getRandomValues(new Uint8Array(16));
 const iv = crypto.getRandomValues(new Uint8Array(12));
 const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(`${user}:${pass}`), 'PBKDF2', false, ['deriveKey']);
 const key = await crypto.subtle.deriveKey({ name: 'PBKDF2', salt, iterations: iter, hash: 'SHA-256' }, base, { name: 'AES-GCM', length: 256 }, false, ['encrypt']);
-const ct = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, new TextEncoder().encode(html)));
+const ct = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, new TextEncoder().encode(JSON.stringify(vault))));
 const b = (u) => Buffer.from(u).toString('base64');
 mkdirSync('public/private', { recursive: true });
-writeFileSync('public/private/vault.json', JSON.stringify({ v: 1, iter, salt: b(salt), iv: b(iv), ct: b(ct) }));
-console.log(`vault written: ${sections.length} sections, ${Math.round(ct.length / 1024)} KB`);
+writeFileSync('public/private/vault.json', JSON.stringify({ v: 2, iter, salt: b(salt), iv: b(iv), ct: b(ct) }));
+console.log(`vault written: ${Object.keys(vault.extras).length} public pages with private notes, ${Object.keys(vault.pages).length} private pages, ${vault.points.length} private map points`);
