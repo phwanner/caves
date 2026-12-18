@@ -29,7 +29,6 @@ members:
   - { name: Motz Say Ha, slug: motz-say-ha }
   - { name: Monolito, slug: monolito }
   - { name: "Blue Abyss (underground)", slug: blue-abyss }
-  - { name: "Hoyo Negro (protected, closed)", slug: hoyo-negro }
   - { name: Muul Ha }
   - { name: Manatí }
   - { name: Nohoch Kin }

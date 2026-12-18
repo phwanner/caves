@@ -22,7 +22,7 @@ updated: 2026-12-18
 
 ## Situation
 
-Blue Abyss is a large depression inside the cave, in the Nohoch Nah Chich region of Sistema Sac Actun. It has no opening to the surface: like Hoyo Negro, it can only be reached by diving through the cave.
+Blue Abyss is a large depression inside the cave, in the Nohoch Nah Chich region of Sistema Sac Actun. It has no opening to the surface: it can only be reached by diving through the cave.
 
 ## Access
 
