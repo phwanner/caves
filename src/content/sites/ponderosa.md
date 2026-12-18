@@ -4,7 +4,9 @@ type: cenote
 aka: ["Jardín del Edén (commercial name)"]
 systemName: "Sistema Ponderosa"
 system: "Sistema Ponderosa"
-position: { lat: 20.488853, lng: -87.250005 }
+position: { lat: 20.4917296, lng: -87.2580739 }
+access:
+  - { label: "Site entrance", lat: 20.488853, lng: -87.250005, note: "On the road: the entrance of Jardín del Edén." }
 facts:
   - { label: 'Our dives', value: "5 (2018–2020)", source: 'Our dive log' }
   - { label: 'Deepest on our dives', value: "28 m", source: 'Our dive log' }
@@ -34,11 +36,11 @@ updated: 2026-12-17
 
 ## Situation
 
-Ponderosa is the cenote that gave its name to Sistema Ponderosa; it is run commercially as Jardín del Edén. The River Run line has one of the most beautiful haloclines in the region. Ponderosa lies about 2.5 km south-west of Puerto Aventuras. The maps place it in Sistema Ponderosa.
+Ponderosa is the cenote that gave its name to Sistema Ponderosa; it is run commercially as Jardín del Edén. The River Run line has one of the most beautiful haloclines in the region. Ponderosa lies about 3.1 km west of Puerto Aventuras. Nearby dived sites: Chikin Ha (~950 m). The maps place it in Sistema Ponderosa.
 
 ## Access
 
-Diving here on your own is not allowed: to enter the cenote you must be accompanied by an approved dive centre, a guide or an instructor. Fees and rules change: check on site.
+The site entrance is on the road (access point below); the cenote is further in. Diving here on your own is not allowed: to enter the cenote you must be accompanied by an approved dive centre, a guide or an instructor. Fees and rules change: check on site.
 
 ## Diving
 

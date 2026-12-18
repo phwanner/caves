@@ -12,7 +12,7 @@ updated: 2026-12-17
 
 ## Situation
 
-Chikin Ha lies about 3.4 km west of Puerto Aventuras.
+Chikin Ha lies about 3.4 km west of Puerto Aventuras. Nearby dived sites: Ponderosa (~950 m).
 
 ## Access
 
