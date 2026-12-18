@@ -258,12 +258,6 @@
   "lng": -87.490028
  },
  {
-  "slug": "jardin-del-eden",
-  "name": "Jardín del Edén (Ponderosa)",
-  "lat": 20.488853,
-  "lng": -87.250005
- },
- {
   "slug": "kan-ha",
   "name": "Kan Ha",
   "lat": 20.19876,
@@ -412,6 +406,12 @@
   "name": "Pet Cemetery",
   "lat": 20.317725,
   "lng": -87.409737
+ },
+ {
+  "slug": "ponderosa",
+  "name": "Ponderosa",
+  "lat": 20.488853,
+  "lng": -87.250005
  },
  {
   "slug": "puerta-maya",
