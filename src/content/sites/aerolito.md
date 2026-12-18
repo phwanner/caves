@@ -25,7 +25,7 @@ updated: 2026-12-17
 
 ## Situation
 
-The cave is unlike anything else in the area: big rooms, sea life deep inside, and salt water that pushes under the ledges. Aerolito is on the island of Cozumel.
+Aerolito is on the island of Cozumel. The cave is unlike anything else in the area: big rooms, sea life deep inside, and salt water that pushes under the ledges.
 
 ## Access
 
