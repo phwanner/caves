@@ -25,8 +25,23 @@ updated: 2026-12-17
 
 ## Situation
 
-Aerolito is on the island of Cozumel.
+The cave is unlike anything else in the area: big rooms, sea life deep inside, and salt water that pushes under the ledges. Aerolito is on the island of Cozumel.
 
 ## Access
 
-Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.
+A sign now blocks the road to the main entrance pool, so you may have to park closer to the road. Keep things out of sight and leave nothing extra in the car: locals are mostly friendly but can be opportunistic.
+
+The best way into the cave is not the big lagoon but the second, smaller pond.
+
+## Diving
+
+- **Finding the mainline.** It is a fair way in. Once you descend and cross the halocline, keep going straight for a good 60 m (200 ft or more). A sign sits under a ledge; the mainline runs above it, sometimes right at the salt interface.
+- **The first 90–120 m** (300–400 ft) can be messy: a strong halocline and a current that can be strong and can change direction during the dive.
+- **Watch the line.** Much of it is thin #18 white line, and the cave wears it down quickly: it can snap if you look at it the wrong way. A lot of it was replaced during the mapping project.
+- **Orange route, first dive (plan 3 tanks):** the most rewarding. Expect lots of sea stars, shells, salt water pushing under a shelf and bubbling up in a "boiling" effect, and the Big Room.
+- **Purple and fuchsia routes:** a good second dive.
+- **Red route, the road to Chankanaab:** great on a scooter. Long, dark, black passage that just keeps going; it can feel a bit repetitive.
+- **Sulfur Falls:** do the jump to Sulfur Falls and follow that mainline onwards; at the 4-way T go left and continue. Another dive: go right at the 4-way T, where the line reaches beautiful crystals around station 1600.
+- **Mystic River** (jump downwards): very nice, but sidemount only and stay sharp: the fluffy red Saharan silt at the bottom is no joke.
+
+The colours refer to the two annotated route overviews in the maps below.
