@@ -3,7 +3,7 @@ name: "Minotauro"
 type: cenote
 systemName: "Sistema Minotauro"
 system: "Sistema Minotauro"
-position: { lat: 20.475431, lng: -87.264282 }
+position: { lat: 20.4868621, lng: -87.271396 }
 facts:
   - { label: 'Our dives', value: "3 (2019–2023)", source: 'Our dive log' }
   - { label: 'Deepest on our dives', value: "17 m", source: 'Our dive log' }
@@ -31,7 +31,7 @@ updated: 2026-12-17
 
 ## Situation
 
-Minotauro lies about 4.5 km south-west of Puerto Aventuras. The maps place it in Sistema Minotauro.
+Minotauro lies about 4.6 km west of Puerto Aventuras. Nearby dived sites: Taj Mahal (Tajma Ha) (~700 m). The maps place it in Sistema Minotauro.
 
 ## Access
 
