@@ -1,0 +1,15 @@
+---
+name: "Cha-Ayim"
+type: cenote
+position: { lat: 20.25325, lng: -87.496389 }
+draft: true
+updated: 2026-12-17
+---
+
+## Situation
+
+Cha-Ayim lies about 5.7 km north-west of Tulum. We do not have a cave map for this site yet.
+
+## Access
+
+Access details for this site are still to be written. Ask locally for the current access and entrance fee, and follow the owners' rules.

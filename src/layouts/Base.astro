@@ -1,0 +1,35 @@
+---
+import '../styles/global.css';
+interface Props { title: string; description?: string }
+const { title, description = 'Cave diving sites of the Riviera Maya: positions, access and cave maps, shared by divers for divers.' } = Astro.props;
+const full = title === 'Riviera Maya Caves' ? title : `${title} · Riviera Maya Caves`;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{full}</title>
+    <meta name="description" content={description} />
+    <!-- Pilot: keep out of search engines until launch -->
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/">Riviera Maya Caves</a>
+      <nav>
+        <a href="/#map">Map</a>
+        <a href="/sites">Sites</a>
+        <a href="/about">About</a>
+      </nav>
+    </header>
+    <main>
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <p>Cave maps belong to their authors and are credited on each page. Positions and notes are shared in good faith and may be out of date: always check locally before diving.</p>
+      <p>Full cave training required. <a href="/about">About this site</a> · <a href="/private">Private</a></p>
+    </footer>
+  </body>
+</html>

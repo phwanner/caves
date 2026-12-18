@@ -1,0 +1,34 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { allPoints } from '../../lib/points';
+const points = await allPoints();
+const all = await getCollection('sites');
+const special = all.filter((s) => s.data.type !== 'cenote');
+const onMap = new Set(points.map((p) => p.slug));
+const noPosition = all.filter((s) => s.data.type === 'cenote' && !onMap.has(s.id));
+---
+<Base title="All sites">
+  <h1>All sites</h1>
+
+  {special.length > 0 && (
+    <>
+      <h2>Cave systems and special places</h2>
+      <ul class="site-list">
+        {special.map((s) => (
+          <li><a href={`/sites/${s.id}`}>{s.data.name}</a> <span class="badge">{s.data.type === 'system' ? 'system' : 'underground'}</span></li>
+        ))}
+      </ul>
+    </>
+  )}
+
+  <h2>Cenotes</h2>
+  <ul class="site-list">
+    {points.map((p) => (
+      <li>{p.href ? <a href={p.href}>{p.name}</a> : <span class="soon">{p.name}</span>}</li>
+    ))}
+    {noPosition.map((s) => (
+      <li><a href={`/sites/${s.id}`}>{s.data.name}</a> <span class="soon">(position to come)</span></li>
+    ))}
+  </ul>
+</Base>

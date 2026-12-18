@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import SiteMap from '../components/SiteMap.astro';
+import { allPoints } from '../lib/points';
+const points = await allPoints();
+const withPage = points.filter((p) => p.href).length;
+---
+<Base title="Riviera Maya Caves">
+  <h1>Riviera Maya Caves</h1>
+  <p class="lead">
+    {points.length} cave diving sites around Tulum and the Riviera Maya, dived over ten years.
+    For each one: where it is, how to get in, and the cave maps we collected, with their authors credited.
+  </p>
+
+  <div class="warning danger">
+    <strong>Full cave divers only.</strong>
+    Every site listed here is a cave dive, not a cavern or swimming spot. Diving them requires full cave
+    certification, cave-appropriate equipment and current experience. Maps are navigation aids drawn by
+    their authors at a given date; lines, jumps and restrictions change. Nothing here replaces training,
+    local knowledge or your own judgement.
+  </div>
+
+  <h2 id="map">Map</h2>
+  <p class="lead">Tap a marker for its name and coordinates. Every site has its own page with its access and cave maps.</p>
+  <SiteMap points={points} />
+
+  <p><a href="/sites">All sites, A–Z →</a></p>
+</Base>

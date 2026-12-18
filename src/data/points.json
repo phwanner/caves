@@ -1,0 +1,566 @@
+[
+ {
+  "slug": "abejas",
+  "name": "Abejas",
+  "lat": 20.233222,
+  "lng": -87.421972
+ },
+ {
+  "slug": "aerolito",
+  "name": "Aerolito",
+  "lat": 20.465813,
+  "lng": -86.978444
+ },
+ {
+  "slug": "angelita",
+  "name": "Angelita",
+  "lat": 20.13752,
+  "lng": -87.577778
+ },
+ {
+  "slug": "bat-cave",
+  "name": "Bat Cave",
+  "lat": 20.324206,
+  "lng": -87.39178
+ },
+ {
+  "slug": "burrodromo",
+  "name": "Burrodromo",
+  "lat": 20.692356,
+  "lng": -87.032819
+ },
+ {
+  "slug": "calavera",
+  "name": "Calavera",
+  "lat": 20.227878,
+  "lng": -87.458044
+ },
+ {
+  "slug": "calimba",
+  "name": "Calimba",
+  "lat": 20.251028,
+  "lng": -87.466917
+ },
+ {
+  "slug": "camilo",
+  "name": "Camilo",
+  "lat": 20.258611,
+  "lng": -87.485611
+ },
+ {
+  "slug": "car-wash",
+  "name": "Car Wash (Aktun Ha)",
+  "lat": 20.274345,
+  "lng": -87.486312
+ },
+ {
+  "slug": "caracol",
+  "name": "Caracol",
+  "lat": 20.297247,
+  "lng": -87.415542
+ },
+ {
+  "slug": "carris-loft",
+  "name": "Carri's Loft",
+  "lat": 20.259111,
+  "lng": -87.486333
+ },
+ {
+  "slug": "caterpillar",
+  "name": "Caterpillar",
+  "lat": 20.064194,
+  "lng": -87.634528
+ },
+ {
+  "slug": "cha-ayim",
+  "name": "Cha-Ayim",
+  "lat": 20.25325,
+  "lng": -87.496389
+ },
+ {
+  "slug": "chan-hol",
+  "name": "Chan Hol",
+  "lat": 20.157731,
+  "lng": -87.569327
+ },
+ {
+  "slug": "chiil-bal-xuux",
+  "name": "Chi'i'l Bal Xuux",
+  "lat": 20.49875,
+  "lng": -87.346778
+ },
+ {
+  "slug": "chikeen",
+  "name": "Chikeen",
+  "lat": 20.179304,
+  "lng": -87.54571
+ },
+ {
+  "slug": "chikin-ha",
+  "name": "Chikin Ha",
+  "lat": 20.499618,
+  "lng": -87.261464
+ },
+ {
+  "slug": "choco-pek",
+  "name": "Choco Pek",
+  "lat": 20.281278,
+  "lng": -87.46025
+ },
+ {
+  "slug": "chun-ya",
+  "name": "Chun Ya",
+  "lat": 20.309028,
+  "lng": -87.421222
+ },
+ {
+  "slug": "cocom",
+  "name": "Cocom",
+  "lat": 20.759092,
+  "lng": -87.077268
+ },
+ {
+  "slug": "concha",
+  "name": "Concha",
+  "lat": 20.319028,
+  "lng": -87.428028
+ },
+ {
+  "slug": "coop-1",
+  "name": "Coop 1",
+  "lat": 20.365667,
+  "lng": -87.417889
+ },
+ {
+  "slug": "corazon",
+  "name": "Corazón",
+  "lat": 20.182606,
+  "lng": -87.517093
+ },
+ {
+  "slug": "doggi",
+  "name": "Doggi",
+  "lat": 20.071904,
+  "lng": -87.621089
+ },
+ {
+  "slug": "dos-ojos",
+  "name": "Dos Ojos",
+  "lat": 20.325006,
+  "lng": -87.390814
+ },
+ {
+  "slug": "dos-palmas",
+  "name": "Dos Palmas",
+  "lat": 20.324194,
+  "lng": -87.38326
+ },
+ {
+  "slug": "dos-pisos",
+  "name": "Dos Pisos",
+  "lat": 20.18945,
+  "lng": -87.54196
+ },
+ {
+  "slug": "dream-gate",
+  "name": "Dream Gate",
+  "lat": 20.30525,
+  "lng": -87.392785
+ },
+ {
+  "slug": "drunken-snake",
+  "name": "Drunken Snake",
+  "lat": 20.183444,
+  "lng": -87.546917
+ },
+ {
+  "slug": "el-pit",
+  "name": "El Pit",
+  "lat": 20.323176,
+  "lng": -87.409914
+ },
+ {
+  "slug": "el-puente",
+  "name": "El Puente",
+  "lat": 20.281167,
+  "lng": -87.440056
+ },
+ {
+  "slug": "el-toh",
+  "name": "El Toh",
+  "lat": 20.32942,
+  "lng": -87.383279
+ },
+ {
+  "slug": "escondido",
+  "name": "Escondido",
+  "lat": 20.194262,
+  "lng": -87.495925
+ },
+ {
+  "slug": "euforia",
+  "name": "Euforia",
+  "lat": 20.495639,
+  "lng": -87.345111
+ },
+ {
+  "slug": "fenomeno",
+  "name": "Fenómeno",
+  "lat": 20.319722,
+  "lng": -87.42725
+ },
+ {
+  "slug": "galaxian",
+  "name": "Galaxian",
+  "lat": 20.053684,
+  "lng": -87.638006
+ },
+ {
+  "slug": "gilu",
+  "name": "GILU",
+  "lat": 20.16004,
+  "lng": -87.567666
+ },
+ {
+  "slug": "gran-cenote",
+  "name": "Gran Cenote",
+  "lat": 20.246582,
+  "lng": -87.464201
+ },
+ {
+  "slug": "hatzutz-ha",
+  "name": "Hatzutz Ha",
+  "lat": 20.196333,
+  "lng": -87.517361
+ },
+ {
+  "slug": "isla-alamos",
+  "name": "Isla Alamos",
+  "lat": 20.28188,
+  "lng": -87.465261
+ },
+ {
+  "slug": "ixchel",
+  "name": "Ixchel",
+  "lat": 20.36925,
+  "lng": -87.375594
+ },
+ {
+  "slug": "ixel",
+  "name": "Ixel",
+  "lat": 20.071002,
+  "lng": -87.620516
+ },
+ {
+  "slug": "jailhouse",
+  "name": "Jailhouse",
+  "lat": 20.188417,
+  "lng": -87.490028
+ },
+ {
+  "slug": "jardin-del-eden",
+  "name": "Jardín del Edén (Ponderosa)",
+  "lat": 20.488853,
+  "lng": -87.250005
+ },
+ {
+  "slug": "kan-ha",
+  "name": "Kan Ha",
+  "lat": 20.19876,
+  "lng": -87.51307
+ },
+ {
+  "slug": "kim-ha",
+  "name": "Kim Ha",
+  "lat": 20.274121,
+  "lng": -87.47834
+ },
+ {
+  "slug": "koi",
+  "name": "Koi",
+  "lat": 20.360436,
+  "lng": -87.414958
+ },
+ {
+  "slug": "la-gloria",
+  "name": "La Gloria",
+  "lat": 20.312917,
+  "lng": -87.378472
+ },
+ {
+  "slug": "lakech",
+  "name": "Lakech",
+  "lat": 20.31225,
+  "lng": -87.387528
+ },
+ {
+  "slug": "mango",
+  "name": "Mango",
+  "lat": 20.159167,
+  "lng": -87.567778
+ },
+ {
+  "slug": "mayan-blue",
+  "name": "Mayan Blue",
+  "lat": 20.196727,
+  "lng": -87.501029
+ },
+ {
+  "slug": "media-luna",
+  "name": "Media Luna",
+  "lat": 20.398583,
+  "lng": -87.341583
+ },
+ {
+  "slug": "minotauro",
+  "name": "Minotauro",
+  "lat": 20.475431,
+  "lng": -87.264282
+ },
+ {
+  "slug": "monkey-dust",
+  "name": "Monkey Dust",
+  "lat": 20.188528,
+  "lng": -87.55
+ },
+ {
+  "slug": "monolito",
+  "name": "Monolito",
+  "lat": 20.320528,
+  "lng": -87.376667
+ },
+ {
+  "slug": "mosquito-factory",
+  "name": "Mosquito Factory",
+  "lat": 20.198778,
+  "lng": -87.541417
+ },
+ {
+  "slug": "motz-say-ha",
+  "name": "Motz Say Ha",
+  "lat": 20.321351,
+  "lng": -87.37817
+ },
+ {
+  "slug": "muchachos",
+  "name": "Muchachos",
+  "lat": 20.263972,
+  "lng": -87.481056
+ },
+ {
+  "slug": "naharon",
+  "name": "Naharon (Cristal)",
+  "lat": 20.200444,
+  "lng": -87.5
+ },
+ {
+  "slug": "nai-tucha",
+  "name": "Nai Tucha",
+  "lat": 20.361972,
+  "lng": -87.419528
+ },
+ {
+  "slug": "nariz",
+  "name": "Nariz",
+  "lat": 20.305,
+  "lng": -87.435278
+ },
+ {
+  "slug": "nic-te-ha",
+  "name": "Nic Te Ha",
+  "lat": 20.32298,
+  "lng": -87.380028
+ },
+ {
+  "slug": "nohoch-nah-chich",
+  "name": "Nohoch Nah Chich",
+  "lat": 20.298667,
+  "lng": -87.403667
+ },
+ {
+  "slug": "nohoch-pek",
+  "name": "Nohoch Pek",
+  "lat": 20.079889,
+  "lng": -87.619278
+ },
+ {
+  "slug": "odyssey",
+  "name": "Odyssey",
+  "lat": 20.172953,
+  "lng": -87.471038
+ },
+ {
+  "slug": "otooch-kisin",
+  "name": "Otooch Kisin (Infierno)",
+  "lat": 20.316028,
+  "lng": -87.402306
+ },
+ {
+  "slug": "outland",
+  "name": "Outland",
+  "lat": 20.312167,
+  "lng": -87.427361
+ },
+ {
+  "slug": "paanah",
+  "name": "Paanah",
+  "lat": 20.298306,
+  "lng": -87.41541
+ },
+ {
+  "slug": "pet-cemetery",
+  "name": "Pet Cemetery",
+  "lat": 20.317725,
+  "lng": -87.409737
+ },
+ {
+  "slug": "puerta-maya",
+  "name": "Puerta Maya",
+  "lat": 20.406029,
+  "lng": -87.327828
+ },
+ {
+  "slug": "ramon",
+  "name": "Ramon",
+  "lat": 20.216278,
+  "lng": -87.505972
+ },
+ {
+  "slug": "rancho-la-teresita",
+  "name": "Rancho La Teresita",
+  "lat": 20.30906,
+  "lng": -87.37196
+ },
+ {
+  "slug": "regina",
+  "name": "Regina",
+  "lat": 20.197019,
+  "lng": -87.506974
+ },
+ {
+  "slug": "regina-backdoor",
+  "name": "Regina backdoor",
+  "lat": 20.195861,
+  "lng": -87.505833
+ },
+ {
+  "slug": "sac-actun",
+  "name": "Sac Actun",
+  "lat": 20.3182,
+  "lng": -87.41057
+ },
+ {
+  "slug": "sac-be-ha",
+  "name": "Sac Be Ha",
+  "lat": 20.174389,
+  "lng": -87.555972
+ },
+ {
+  "slug": "santa-maria",
+  "name": "Santa Maria",
+  "lat": 20.193778,
+  "lng": -87.518222
+ },
+ {
+  "slug": "shoam",
+  "name": "Shoam",
+  "lat": 20.196778,
+  "lng": -87.502306
+ },
+ {
+  "slug": "string-of-pearls",
+  "name": "String of Pearls",
+  "lat": 20.71275,
+  "lng": -87.072472
+ },
+ {
+  "slug": "taj-mahal",
+  "name": "Taj Mahal (Tajma Ha)",
+  "lat": 20.483405,
+  "lng": -87.276861
+ },
+ {
+  "slug": "tak-be-ha",
+  "name": "Tak Be Ha",
+  "lat": 20.326704,
+  "lng": -87.39189
+ },
+ {
+  "slug": "tak-be-lum",
+  "name": "Tak Be Lum",
+  "lat": 20.313409,
+  "lng": -87.398626
+ },
+ {
+  "slug": "temple-of-doom",
+  "name": "Temple of Doom",
+  "lat": 20.2292,
+  "lng": -87.457272
+ },
+ {
+  "slug": "templo-mayor",
+  "name": "Templo Mayor",
+  "lat": 20.359389,
+  "lng": -87.414639
+ },
+ {
+  "slug": "tortuga",
+  "name": "Tortuga",
+  "lat": 20.277432,
+  "lng": -87.475398
+ },
+ {
+  "slug": "tres-estrellas",
+  "name": "Tres Estrellas",
+  "lat": 20.363667,
+  "lng": -87.421167
+ },
+ {
+  "slug": "tucha-ha",
+  "name": "Tucha Ha",
+  "lat": 20.266611,
+  "lng": -87.475083
+ },
+ {
+  "slug": "vaca-ha",
+  "name": "Vaca Ha",
+  "lat": 20.270683,
+  "lng": -87.480501
+ },
+ {
+  "slug": "white-river",
+  "name": "White River",
+  "lat": 20.323472,
+  "lng": -87.431556
+ },
+ {
+  "slug": "xookab-ha",
+  "name": "Xookab Ha",
+  "lat": 20.313909,
+  "lng": -87.389508
+ },
+ {
+  "slug": "xulo",
+  "name": "Xulo",
+  "lat": 20.06075,
+  "lng": -87.626361
+ },
+ {
+  "slug": "xunaan-ha",
+  "name": "Xunaan Ha",
+  "lat": 20.343806,
+  "lng": -87.360988
+ },
+ {
+  "slug": "yaakun",
+  "name": "Yaakun",
+  "lat": 20.623861,
+  "lng": -87.185028
+ },
+ {
+  "slug": "zacil-ha",
+  "name": "Zacil Ha",
+  "lat": 20.274397,
+  "lng": -87.48835
+ }
+]

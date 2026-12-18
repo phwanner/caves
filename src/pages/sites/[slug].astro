@@ -1,0 +1,112 @@
+---
+import Base from '../../layouts/Base.astro';
+import SiteMap from '../../components/SiteMap.astro';
+import { getCollection, render } from 'astro:content';
+import { fmtCoord } from '../../lib/points';
+
+export async function getStaticPaths() {
+  const sites = await getCollection('sites');
+  return sites.map((s) => ({ params: { slug: s.id }, props: { site: s } }));
+}
+const { site } = Astro.props;
+const d = site.data;
+const { Content } = await render(site);
+const all = await getCollection('sites');
+const pageIds = new Set(all.map((s) => s.id));
+
+const mapPoints = [
+  ...(d.position ? [{ name: d.name, lat: d.position.lat, lng: d.position.lng, kind: 'main' as const }] : []),
+  ...d.access.filter((a) => a.lat != null && a.lng != null).map((a) => ({ name: a.label, lat: a.lat!, lng: a.lng!, kind: 'access' as const })),
+];
+const typeLabel = { cenote: 'Cenote', system: 'Cave system', underground: 'Underground site' }[d.type];
+const isImg = (f: string) => /\.(jpe?g|png|webp)$/i.test(f);
+const gmaps = d.position ? `https://www.google.com/maps/search/?api=1&query=${d.position.lat},${d.position.lng}` : null;
+---
+<Base title={d.name}>
+  <p>
+    <span class="badge type">{typeLabel}</span>
+    {d.draft && <span class="badge draft">Draft</span>}
+  </p>
+  <h1>{d.name}</h1>
+  {d.aka.length > 0 && <p class="lead">Also known as {d.aka.join(', ')}</p>}
+  {d.system && (
+    <p>Part of {pageIds.has(d.system) ? <a href={`/sites/${d.system}`}>{d.systemName ?? d.system}</a> : (d.systemName ?? d.system)}</p>
+  )}
+
+  {d.restricted && (
+    <div class="warning danger"><strong>Access prohibited.</strong> {d.restricted}</div>
+  )}
+
+  {d.position && (
+    <p class="coords">
+      {fmtCoord(d.position.lat, d.position.lng)} · <a href={gmaps!}>Open in Google Maps</a>
+    </p>
+  )}
+
+  {d.facts.length > 0 && (
+    <div class="facts">
+      {d.facts.map((f) => (
+        <div class="fact"><div class="label">{f.label}</div><div class="value">{f.value}</div>{f.source && <div class="src">{f.source}</div>}</div>
+      ))}
+    </div>
+  )}
+
+  <Content />
+
+  {d.access.length > 0 && (
+    <>
+      <h3>Access points</h3>
+      <ul class="access-list">
+        {d.access.map((a) => (
+          <li>
+            <strong>{a.label}</strong>
+            {a.lat != null && <> · <span class="coords">{fmtCoord(a.lat, a.lng!)}</span> · <a href={`https://www.google.com/maps/search/?api=1&query=${a.lat},${a.lng}`}>Google Maps</a></>}
+            {a.note && <div>{a.note}</div>}
+          </li>
+        ))}
+      </ul>
+    </>
+  )}
+
+  {mapPoints.length > 0 && <SiteMap points={mapPoints} small zoom={16} />}
+
+  {d.members.length > 0 && (
+    <>
+      <h2>Cenotes of the system</h2>
+      <ul class="members">
+        {d.members.map((m) => (
+          <li>{m.slug && pageIds.has(m.slug) ? <a href={`/sites/${m.slug}`}>{m.name}</a> : m.name}</li>
+        ))}
+      </ul>
+    </>
+  )}
+
+  {d.maps.length > 0 && (
+    <>
+      <h2>Cave maps</h2>
+      <div class="maps">
+        {d.maps.map((m) => (
+          <div class="map-card">
+            <a class="thumb" href={m.file} target="_blank" rel="noopener">
+              {isImg(m.file) ? <img src={m.file} alt={m.title} loading="lazy" /> : <img src={m.file.replace(/\.pdf$/i, '.preview.jpg')} alt={`${m.title} (PDF)`} loading="lazy" />}
+            </a>
+            <div class="meta">
+              <div>{m.title}{!isImg(m.file) && <span class="badge" style="margin-left:0.4rem">PDF</span>}</div>
+              <div class="credit">{m.credit}</div>
+              {m.source && <div class="credit">{m.source}</div>}
+            </div>
+          </div>
+        ))}
+      </div>
+    </>
+  )}
+
+  {d.sources.length > 0 && (
+    <>
+      <h2>Sources</h2>
+      <ul>{d.sources.map((s) => <li><a href={s.url}>{s.title}</a></li>)}</ul>
+    </>
+  )}
+
+  <p class="lead" style="margin-top:2rem;font-size:0.85rem">Last updated {d.updated.toISOString().slice(0, 10)}.</p>
+</Base>
