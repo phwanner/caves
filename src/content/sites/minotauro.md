@@ -3,7 +3,9 @@ name: "Minotauro"
 type: cenote
 systemName: "Sistema Minotauro"
 system: "Sistema Minotauro"
-position: { lat: 20.4868621, lng: -87.271396 }
+position: { lat: 20.48166, lng: -87.27114 }
+access:
+  - { label: "Site entrance (green house)", lat: 20.475431, lng: -87.264282, note: "On Highway 307: the green house where you pay." }
 facts:
   - { label: 'Our dives', value: "3 (2019–2023)", source: 'Our dive log' }
   - { label: 'Deepest on our dives', value: "17 m", source: 'Our dive log' }
@@ -31,11 +33,11 @@ updated: 2026-12-17
 
 ## Situation
 
-Minotauro lies about 4.6 km west of Puerto Aventuras. Nearby dived sites: Taj Mahal (Tajma Ha) (~700 m). The maps place it in Sistema Minotauro.
+Minotauro lies about 4.8 km south-west of Puerto Aventuras. Nearby dived sites: Taj Mahal (Tajma Ha) (~650 m). The maps place it in Sistema Minotauro.
 
 ## Access
 
-Just 20 m after the former Zero Gravity coming from Tulum, 4 km before the new Zero Gravity / Puerto Aventuras and 150 m before the Pemex. Green house; about 300 MXN. Leave your tanks at the bottom of the cenote, at the end of the path. Fees and rules change: check on site.
+The access points we recorded are listed below. Just 20 m after the former Zero Gravity coming from Tulum, 4 km before the new Zero Gravity / Puerto Aventuras and 150 m before the Pemex. Green house; about 300 MXN. Leave your tanks at the bottom of the cenote, at the end of the path. Fees and rules change: check on site.
 
 ## Diving
 

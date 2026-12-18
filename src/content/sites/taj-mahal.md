@@ -27,7 +27,7 @@ updated: 2026-12-17
 
 ## Situation
 
-Taj Mahal (Tajma Ha) lies about 5.3 km west of Puerto Aventuras. Nearby dived sites: Minotauro (~700 m). The maps place it in Sistema Taj Mahal.
+Taj Mahal (Tajma Ha) lies about 5.3 km west of Puerto Aventuras. Nearby dived sites: Minotauro (~650 m). The maps place it in Sistema Taj Mahal.
 
 ## Access
 
