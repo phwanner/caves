@@ -47,4 +47,4 @@ The overview map marks nine significant cenotes, two of which we have dived, Tre
 
 ## Access
 
-The cenotes we dived in the system (Coop 1, Tres Estrellas, Nai Tucha, Templo Mayor) are reached from the Chemuyil exit of Highway 307, then about 20 min straight on to the intersection at Rancho Santa Teresa. The key and the payment for all of them are at the park entrance (access point below). Nai Tucha is closed. See the pages of the individual cenotes for directions. Fees and rules change: check on site.
+The cenotes we dived in the system (Coop 1, Tres Estrellas, Nai Tucha, Templo Mayor) are reached from the Chemuyil exit of Highway 307, then about 20 min straight on to the intersection at Rancho Santa Teresa. The key and the payment for all of them are at the park entrance (access point below). Nai Tucha, closed for a while, is open again. See the pages of the individual cenotes for directions. Fees and rules change: check on site.

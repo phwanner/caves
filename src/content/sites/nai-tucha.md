@@ -19,8 +19,8 @@ Nai Tucha lies about 12 km west of Akumal. Nearby dived sites: Tres Estrellas (~
 
 ## Access
 
-The access points we recorded are listed below. Nai Tucha is now closed. To dive this part of the system, drive to the end of the Chemuyil road to Koi.
+The access points we recorded are listed below. Nai Tucha is open again (it was closed for a while). Take the Chemuyil exit (before Akumal) and drive straight for about 20 min to the intersection at Rancho Santa Teresa, then turn left: Nai Tucha is at the end of the road, past the Coop 1 shaft and Tres Estrellas. Key and payment at the park entrance (access point below). Fees and rules change: check on site.
 
 ## Diving
 
-- When it was open, Nai Tucha was fine with a scooter.
+- Fine with a scooter.
