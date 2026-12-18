@@ -5,6 +5,8 @@ type: system
 facts:
   - { label: Surveyed length, value: "about 75 km (end of 2012)", source: "AMCS Activities Newsletter 37" }
   - { label: Area, value: "Inland from Chemuyil" }
+access:
+  - { label: "Park entrance (key and payment)", lat: 20.368917, lng: -87.413139 }
 members:
   - { name: "K'oox Baal" }
   - { name: Chun Che Chen }
@@ -45,4 +47,4 @@ The overview map marks nine significant cenotes, two of which we have dived, Tre
 
 ## Access
 
-Each cenote of the system has its own access and owner. See the pages of the individual cenotes for directions.
+The cenotes we dive in the system (Coop 1, Tres Estrellas, Koi, Templo Mayor) are reached from the Chemuyil exit of Highway 307, then about 20 min straight on to the intersection at Rancho Santa Teresa. The key and the payment for all of them are at the park entrance (access point below). Nai Tucha is closed. See the pages of the individual cenotes for directions. Fees and rules change: check on site.

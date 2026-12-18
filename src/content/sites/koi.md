@@ -4,6 +4,8 @@ type: cenote
 system: sistema-koox-baal
 systemName: "Sistema K'oox Baal"
 position: { lat: 20.360436, lng: -87.414958 }
+access:
+  - { label: "Park entrance (key and payment)", lat: 20.368917, lng: -87.413139, note: "Collect the key and pay here for all the K'oox Baal cenotes." }
 draft: true
 updated: 2026-12-17
 ---
@@ -14,7 +16,7 @@ Koi lies about 11 km west of Akumal. Nearby dived sites: Templo Mayor (~100 m), 
 
 ## Access
 
-Drive to the end of the Chemuyil road. The stairs are in bad shape. Nearby there is another cenote with a spiral staircase (Templo Mayor). Fees and rules change: check on site.
+The access points we recorded are listed below. Drive to the end of the Chemuyil road; key and payment at the park entrance (access point below). The stairs are in bad shape. Nearby there is another cenote with a spiral staircase (Templo Mayor). Fees and rules change: check on site.
 
 ## Diving
 

@@ -4,6 +4,8 @@ type: cenote
 system: sistema-koox-baal
 systemName: "Sistema K'oox Baal"
 position: { lat: 20.363667, lng: -87.421167 }
+access:
+  - { label: "Park entrance (key and payment)", lat: 20.368917, lng: -87.413139, note: "Collect the key and pay here for all the K'oox Baal cenotes." }
 maps:
   - file: /maps/tres-estrellas/tresestrellas.pdf
     title: "Cenote Tres Estrellas, part of Sistema Tux Kupaxa (2010)"
@@ -19,4 +21,4 @@ Tres Estrellas lies about 12 km west of Akumal. Nearby dived sites: Nai Tucha (~
 
 ## Access
 
-Take the Chemuyil exit (before Akumal) and drive straight for about 20 min to the intersection at Rancho Santa Teresa, then turn left. Tres Estrellas is between the Coop 1 shaft and Nai Tucha, on the right at the end of the road (space to park). The stairs are in bad shape, but the walk is easy. Key and payment at the entrance of the park (position to come). Fees and rules change: check on site.
+The access points we recorded are listed below. Take the Chemuyil exit (before Akumal) and drive straight for about 20 min to the intersection at Rancho Santa Teresa, then turn left. Tres Estrellas is between the Coop 1 shaft and Nai Tucha, on the right at the end of the road (space to park). The stairs are in bad shape, but the walk is easy. Key and payment at the park entrance (access point below). Fees and rules change: check on site.
