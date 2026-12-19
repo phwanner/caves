@@ -10,7 +10,7 @@ updated: 2026-12-17
 
 ## Situation
 
-Dos Ojos lies about 11 km south-west of Akumal. Nearby dived sites: Bat Cave (~150 m), Tak Be Ha (~200 m), Dos Palmas (~800 m), El Toh (~950 m). It is one of the entrances to Sistema Sac Actun. We do not have a cave map for this site yet.
+Dos Ojos lies about 11 km south-west of Akumal. Nearby dived sites: Tak Be Ha (~200 m), Dos Palmas (~800 m), El Toh (~950 m). It is one of the entrances to Sistema Sac Actun. We do not have a cave map for this site yet.
 
 ## Access
 

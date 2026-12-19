@@ -22,7 +22,6 @@ members:
   - { name: Pet Cemetery, slug: pet-cemetery }
   - { name: El Pit, slug: el-pit }
   - { name: Dos Ojos, slug: dos-ojos }
-  - { name: Bat Cave, slug: bat-cave }
   - { name: Tak Be Ha, slug: tak-be-ha }
   - { name: La Gloria, slug: la-gloria }
   - { name: Nic Te Ha, slug: nic-te-ha }
