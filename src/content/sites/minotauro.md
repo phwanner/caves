@@ -10,6 +10,10 @@ facts:
   - { label: 'Our dives', value: "3 (2019–2023)", source: 'Our dive log' }
   - { label: 'Deepest on our dives', value: "17 m", source: 'Our dive log' }
 maps:
+  - file: /maps/minotauro/sistema-minotauro-reato-2015.jpg
+    title: "Sistema Minotauro, Rancho San Miguel"
+    credit: "Cartography: Alessandro Reato, 2015"
+    source: "© 2015 Alessandro Reato"
   - file: /maps/minotauro/minotauro.jpg
     title: "Sistema Minotauro, upstream survey"
     credit: "Credits as printed on the map"
